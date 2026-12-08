@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Córdoba en redes 2026</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enredes-sicchar.github.io/2026/">
+<meta property="og:title" content="Córdoba en redes 2026 · Sicchar">
+<meta property="og:description" content="Así se habló de política en las redes. Los actores políticos en la conversación digital de Córdoba, de enero a noviembre de 2026.">
+<meta property="og:image" content="https://enredes-sicchar.github.io/2026/portada.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Córdoba en redes 2026 · Sicchar">
+<meta name="twitter:description" content="Así se habló de política en las redes. Los actores políticos en la conversación digital de Córdoba en 2026.">
+<meta name="twitter:image" content="https://enredes-sicchar.github.io/2026/portada.png">
+
+<meta name="description" content="Sicchar · Los actores políticos en la conversación digital de Córdoba, enero a noviembre de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800;900&display=swap">
+<style>
+:root{
+  --negro:#1D1D1E; --naranja:#EF6030; --violeta:#7830F0; --agua:#30F0C3; --amarillo:#F0E830;
+  --marron:#9B6553; --gris:#666060; --salmon:#FFB299; --blanco:#F6F6F7;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#0d0d0e;overflow:hidden;-webkit-tap-highlight-color:transparent}
+body{font-family:"Raleway",system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;
+  display:flex;align-items:center;justify-content:center;user-select:none;-webkit-user-select:none}
+button{font-family:inherit}
+
+/* escenario 9:16 */
+.stage{position:relative;height:100dvh;width:min(100vw,calc(100dvh*9/16));overflow:hidden;container-type:inline-size;background:var(--negro)}
+@media (min-aspect-ratio: 10/16){ .stage{height:min(100dvh,900px);width:calc(min(100dvh,900px)*9/16);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.5)} }
+
+/* barras de progreso */
+.prog{position:absolute;top:0;left:0;right:0;z-index:20;display:flex;gap:.9cqw;padding:3.2cqw 3.6cqw 0}
+.prog i{flex:1;height:.9cqw;min-height:3px;border-radius:9px;background:rgba(255,255,255,.32);overflow:hidden;position:relative}
+.prog i b{position:absolute;inset:0;width:0;background:#fff;border-radius:9px}
+.stage.claro .prog i{background:rgba(29,29,30,.18)} .stage.claro .prog i b{background:var(--negro)}
+
+/* tarjetas */
+.card{position:absolute;inset:0;padding:13cqw 8cqw 9cqw;display:flex;flex-direction:column;visibility:hidden;transform:translateX(100%);will-change:transform}
+.card.on{visibility:visible;transform:none;z-index:2;box-shadow:-2.5cqw 0 6cqw rgba(0,0,0,.28)}
+.card.on.desde-izq{box-shadow:2.5cqw 0 6cqw rgba(0,0,0,.28)}
+.card.va{transition:transform .65s cubic-bezier(.65,0,.35,1)}
+.card.sale{visibility:visible;z-index:1;transform:translateX(-32%);filter:brightness(.72);transition:transform .65s cubic-bezier(.65,0,.35,1),filter .65s}
+.card.sale.atras{transform:translateX(32%)}
+.bg-negro{background:var(--negro);color:var(--blanco)}
+.bg-naranja{background:var(--naranja);color:var(--negro)}
+.bg-violeta{background:var(--violeta);color:#fff}
+.bg-salmon{background:var(--salmon);color:var(--negro)}
+.bg-claro{background:#FBFAF9;color:var(--negro)}
+.kick{font-size:3.6cqw;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.bg-negro .kick{color:var(--naranja)} .bg-naranja .kick,.bg-salmon .kick{color:var(--negro)} .bg-violeta .kick{color:var(--amarillo)} .bg-claro .kick{color:var(--naranja)}
+.mega{font-weight:900;letter-spacing:-.04em;line-height:.86}
+.h{font-weight:800;letter-spacing:-.02em;line-height:1.04}
+.line{font-size:5cqw;font-weight:600;line-height:1.32}
+.marca{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;font-size:2.8cqw;font-weight:700;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.marca i{display:inline-block;height:5.4cqw;aspect-ratio:364/103;background:center/contain no-repeat}
+.marca i.lg-b{background-image:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWwAAABnCAYAAAAkL3jOAAAZh0lEQVR4nO2dd7RlRZWHvz1jACVJaoKIJMltExsFukEQsCW06JCFxhFBRYKMjA6gRFGJgqhIligjSXLOoRsQCUoQ2iYJTZImNaOu+c0fdV7P43HfvXfXqbrhUd9ad60OZ1fteufdfers2gEKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhUKhUCgUCoVCoVAoFAqFwkjAuq1AMyQtASwEfLDBf79hZvd0WKVCoVDoGj1hsCXNAawBrAaMBVYBlmpT/FHgCWA68AxwF3Cjmc3MoGqhUCh0ja4ZbEkLAdsCE4FxGaa4AvilmV2aYWwAJO1KWEO7HGdmF+bSp9AZJH0d2NohUu57oT+RNEbSmeocz0g6QNKCGdbyE6cu30qtQ6HzSDqi3PdCN/iXTk0kaZyka4H7gB06NS+wKHAwMF3SryQt0MG5C4VCIRnZDbakhSSdC9wMbJh7vhbsAkyV9N0u61Hob7yuxJ44Kyr0P1kNtqRxwEPANjnncTIHcLikP0las9vKFPoSZb6+UGhINoMtaRfCrnq+XHPUZHlgsqQJ3Vak0HeUHXOhK2Qx2JK+Avwqx9gZuFzSF7qtRKGvKDvmQldIbrAlbQmcknrczFwoaZNuK1HoG8oOu9AVkhpsSasDZ6Ucs4NcKGmlbitR6AvKDrvQFd6XaiBJswO/BWZPMNw04PeErMX7gH9W/z43wSc+P/BRYGVgpervdZkd+I2k1czs7QTjFUYuJUqk0BWSGWzgIGDxGvL3A0cAV5rZKx5BSUsCnwMmVJ9YVgAOA/apMUZh5FOiRApdIYnBlvRx4DuR4q8Bk8zsotj5zWwqcAJwgqQNCT70j0UO921Jp5nZQ21cey3wlmPsKZE6FQqFQhoknepM1R3gTwoV+VLrM7uk8yN1kqTfpdapMHJQSU0vdInah44KvuudI0SfBdY3s7/U1WEoZjbTzLYCToocYjNJi6TUqVAoFOqSIkrk85Fym5jZ9ATzD4uZfQ24PFJ8UkJVCiOLcohY6AopDPamETKntOkjTsEuBD+5l4mJ9SiMHMohYqErpDDYq0XIHJlg3rYws+cI1fq8rCEpRbhgoVAoJKGWwZY0GyEO2oWZPVJn3gjOjJRbN6kWhZFCicMudIW6O+yYpgBP1ZzTjZm9AFwZITo6tS6FEUGJwy50hbpx2B+IkHm95pyx3EBIrvEwIlLVJY0iZIjOB/xr9c8zgKfN7KWuKVaDyl01P2FN76/++U3Cmp7PPH3HdsySFic0ooZwz2YAM8zME//fNSQtSshKHpoBPQN4wsxizpd6CkmLAWOAUdXn/cDbhCztl1M2C69rsGPkk7fqapPHImQWS65FRiStD2wArAMsDCwAfKSFzKvAHcBtwB1mdnNmNV1IGktY03jCF39BWpQikDSTUNbgVsLabjezNzKrWgtJcwObEQ67lwMWocm9k/QicB1wFXCdmf21A2oOp8u8wPrAqsAShPu0OG0kr1W/f08QylE8Trhv1/XB/VoU2IMQdLFCi2tX7mCQRVNFFolMTOm40Zb0iQg9n2gxZtd7OkoaK+mXkl6PWN9w3Cbp+wpfxI4jadnqZ/tCwjXdW40ZmwE7WL9kiTOSllZoXVeX6yRtXHdtjp/B7JJ2lHRDAt0bcbakVRPperBj3qZhwJJGSfqFcy3J3tTr7rBfjZTbmPiDwCjM7DFJBznFZmZRJgGSxgM/BsZmGH7t6rOvpKOBI8wsuytL0gqEiJ4vZhh+1erzHUk/Bw6ukQdQ+9BR0pzAoYRdWgo2ADaQ9DCwt5ldnWjcd6DgXvsv4CuE7k252A7YTtKtwFFmdkmNsTz3a9hrJe0EHEOLt9ZGos7r8yHpLefTRpLu7bbeKVAXdtgKT/hLI37mdXhR0u4pfmbDrGlOSad0eE0zJR0i6UMR+h7pnOtbQ+RXlfRM6gUN4Zh0d2iW3t9X+Ll1g/skjYnU+zDHPA132KpX6iLZDjtFHHZMQaNVJX01wdzvKSRtCzxKXLJSHeYHjpf0iELN82Qo+N0fJezYOslswP7AE5K8h9HRSNoUuBdYNPNUe0n6vaQF6g4kaTUF9+BBhJ9bNxgD3CdpUoRsrR22pEuAf4uYd9YQNWTfQQqDfUek3EkqXV7aQsFfeDJwDqEmeLdYFrhb4dWwNgouqhsIB6TdYiHgCknfd8hEfQEVmlJfGiMbySrAVQr1fqKoHtA3AEsm06oep0n6mlPGY7DfcW8lnQ1s7pyvzvxNSWGwr6ohe6WkQxLoMGJR8HXeCvx7t3UZxOmSaukj6TLAYyRzc5CkdjNw3T5sSUsDlznlUrAqcH6MoKS1geuBuZJqVJ8TJW3tuD5qhy3pewRfel16Z4dtZrcQwnFi2V/Sw5Im1tVlhHIJcen/uTlZoX+nG0mnEV80LCf7SPqPDOMacDYwZ4ax22FT7wNW0sqEeu+9ZqwHOFkh/rkd3DtsSesBP/QqlWD+pqTq6fjzmvLLARdJelzS/iqlTQGQdAYhvrVXOUvO0Ktq1zIpjzpJOCLD5mE/YM3EY8bo4OHXpGn3l4s5gOPavDZmh/1LnzpNSbbDTtUi7FeEjjN1fZFLAYcAh0i6BXgYOM/Mbqo5bt8haTdgx5rDTCYccP2ekJzwPkJCxiKEXftahCSHWGYn7ByXb+diSRtRf9cyFfgDcDchk+x/CAlCiwLLEOq/rFxzjlMl3ZYwC7TVwd9jwBXA1cDTwAtm9mK1g1yE4NZYl5BUE2tEl5D0ZTNrGU4raQ/CIV8dHiB8f6cBzxPq379Y/d/sBJ/4isCGhPsWw0RJa5jZ3S2u82xMJWkXwnlNKnqvloykbWqEvbRihkJiwN4K7ch6AmUK65O0Uo2f1VRJbRt6SaMl/VTSmzXm/G4b88wv6eUacxytNu+9QkLX/qoXOndKk/G9YX3D8ZKktmPOFdZ1Xo35WkZ0SZpH0muR478p6TgFd0rbSFpC0l6KS5Q6sY3xj3KMd4WkqyL0aMaKnp9Hx5B0feKFDseDCplQB0j6VBfXm8tg3xb5czm0xlpGSTorct5X1CISQdJpkWPfJmm5yDV9SNKhkfNKw2RFKo3BvlKRIXeS9q0x7zwtxt41ctwzFA7Io5E0n6RrnfO+0Ma4HoP9mOPaeyTtLmlNVZsJSXMpZFWvK2krhQdRt8pxNEfS3NUiOs0rkn4jaWd1sIa1MhhshXRfLzMkrZNoTbHGaLcmY46NHLNdH2WrNX05cv6GUSPyp6YP5bAEa9o/cu6JLca9KWLMJPepmn82SXc652/q1pN0bMSamnGJIjcRPYe6Z7QHc6dCVtYWqvnUb7HWHAZ7WsR610i8rnMidLizyXgxbwwnJF7TfhE6NExdV70d9k8TrumuiPmPbzLeXBHj3ZpqPYP0GO3UoWnik9IZ7KckTUi9Xg+pokRmYWYzCJENF6Ye28FahKysi4EXJF0saR9JKQ8SkqOQELC4U2zbNg5dvHwT8FZ/W0sNXAgKmYxrO8e63sy+6ZRpipkdRjio9LCgpM8kVGMq0NLf7+AXETLN/Kne+wTw9QiZppjZA8CwG4AGtMoaTXHo90dgTTO7IsFY0SQ32ABm9rqZfZEQOdJtZgO2ILQle0Rh99+rfiVvBtepZnZeaiXM7G9AzGv7+Ab/totzjFeArSLmbof/jJBZL+H83zSzlAXFLoiQGdXk/7zV8W7OWDb0Uce1C7X4/7p2bjLw6Q7UWW9JFoM9gJkdSagmF9u5PAerESpuTZd0QLeVGUDSUvgTZHLqfzqhyLyHTw/+i8JB5ETnGEeZ2StOmbYwsxsBr4FpdKgdE1d7n5nVyQp+F1XN6NudYs02Kt5NTHJ3yCA8b3itwpPr7LBfA7bslUYLqeKwh8XMphAyrVYHfkDnCxc142BJWwDbm5nniZ6DbZzXn5KzaL2ZvSXpInxJLkNbqm2GL254JvAzx/UxnIvv7aHRrjPGAOQqwXA3PldGs0P55wFPA4vbHNd6qZMfMJQ6BnvPbjaHGEp2gz1A1SZns8rPuS2wNaE4TbdZjeAq2cbMftNFPbwFZo7KosU7uY56Btu7plM6sJO5Dp/BnlfS/AmSaK6tKT8cD3oFJI1qVAvczA4HDk+iVX3qJj8NJtZg32hmpyfUozYdM9gDmNlThML7P1aIXdwe2AgY12ldhnCepFXNLMbPWQtJC+FLXf6DmT2cS59BXEK91HhvvZBf15irLcxsSnUQ6mGo39nrErk7Y8urGL9qx7/3HhSqGqbczMUa7IMT6pCErt44M5tG2O0cplBIfr3q82nCzrfTtXf3lTRH6giFNvCeznekRGdlZG6KkZU0GpjHIfJyhmiXhiQodeA1ADkbdsQY7N5Lla6QNB9p63hA3FndQ71YEqNnnrRVF+grqg8wqxbvBOBLpH1FasY3JE0xszM6NB+825XQiluyaJEW75quz6JFb/C3jGO/nHHsjqLQ9u4s0vqvIe4BdURiHZLQMwa7EZXf+x7C4eCShAPL9atPzkL+p0u6t4Odjr0Po3uyaJEW75ruz6JFHrwukVdzKFHxvxEyPdFjUKHJ89jqswOh+FsOYgz2TamVSEFPG+zBmNlUQjnF4yB01ib4ucYCX8CfcNKK44CUSRPN+ITj2hfN7NVciiTEsyYIiQn9gtcA9Foz5465RBTSxpciVPJckBAz/cnqk7tN2gDe9b5UnbX1HH1jsIdSheE9CpwH7C1pFUK37R1IY7zXlzShQ5lNnvZL03IpkZiGhZOaMC2HEoX8VMEDSxB+jz9OMNAD5VNzdlZvF6/BzhlfXou+NdhDMbP7CPWR95c0lhB9sj0wb41hf8ggn3oOFKqneWKVn8mkSmq8BvvpLFrkoSdcCjWopb9CF/DPAhsTort6udEB+A8dcx4S1yJrpmO3MLPJZrYH4fDioBpDfVLOjioReCNheiLjqg1c68qV3VhIg6RVJJ0o6VlC7PfRBIPd68Ya/DvsF1tf0h1GpMEewMxmmtmBwBrEv3J7a2F48R4a9WxI1hBiDsMKPYakJSVdQ+ha9DVCB5x+w/udeTWHEikY0QZ7gCraZBz+CnTgr4Xhxft62i8Gu9/dBu9pFMok/4jQWu6zHZz6QsDVMLgNisHuN8zsaULVPi8LqUWB9Jr83Xl9P7yCAvzDc7GknGGaBQdVCO2DxFU3jOExgotlmarK57TE43vtnLfoWcdwHzpKWpjQoHP2QZ8PDfl7o/+7xsyOSaJ1JGZ2j6Tz8ZfvXJNMh31mNkNybUbnyqFHBt52Xj8XPfxFea9Q1fq5lfSuj+cI+QPThnweb1A/5gOJ5/bSs2+HMVEiGwAtOy834C1CWdNucyZ+g91LjQ9GssHuF7yv2DndWDFjN5SpyuFeQ31j/TxwAyHa4gngATP7i0P+gzXnH8qI8STEGOzYKIVWRcY7RUxad27dX6H98MM6YYqdxBv10S/rAv8OLOeOLWbs4WR+RPzm5DFCDZBrzKxuElRqg90v5z4tiXnyxL629oTBrl6/nnOK5dbdk1XlzSDsFl4X0gpZtCi0RZX8skeE6L3Apma2rJkdk8BYQ3qXyHvaYMe2yVlSGRviOvGu4f1ZtPh/XGmwHYgNT4HXYH8yixZ56HcD0Ej/GGN9nJmtbmapO0qVHfYwuF0iZvao85BsMJsB58QKJ8S7gNzJKn/EV+x/FUJcbHYkXUv7D6y/m9lG1Z//5JyqY80sJO2NL2LocDO7evAQiVXqNI3039o5xm/NbM8UyjSgGOxhiE1N/yPNuy8Px1b0hsFe2Hl97ugFr/GdAJySQ5HBSFoO2NAhcsegPz/gnG4tSfN2KOPxi/hqkH8jlyK9QJVq7jlonEGGbumDKAZ7GGJPT2N3d1tU3VW6hqSP4DfYuSt3eQv3b9kh99IazuvrGGzI1y19KB6X0gwzG/q20O8GYKj+Y53y5yRomdaMDyceb8REicQupE6x+WNryKbA22cQMtdqNrMnCZUHPcQkAXnZxHn9rKasZvYm/iat3kbEbqr2YJ7ko0aV20aaS2Qlp/xFqRQZBk/1ynbo9wfsLGJdItfVmHNrSWeY2ZU1xqjDbhEynSiufxm+kKrvErpzZEHSh4EtnWJDDfRVwDoO+fFVX82c/vmdnNff0fqSvmce5/W5K0amjoTKZrAlrQeMjxB9FTjDW9s+ymCb2bOS7gFWj5EHTpG0rpk9ESkfhaTdgLWcYg+aWSeqd/0W2Mdx/YqSNjez32XSZ0d8FffuNbOh7aouAA51znsgcW9BLancYV63S6Pyuv2+Yxuqv9cOZGt5JmkB/D1OW5HlfkmaSL23jUk4D9vr+HZOqCG7MHB71TWmI0hag7hMy040MMDM7iIkH3g4MIMqAxlvP3CKvatxqpk9gr+d2WZVL88c7I/PHTLFzBq9XY00l4ir7gt5K/bliDzJ9YDdq6b8mMrot020wTaz04E6Bw+jCEbb88ochaQxwLXEdWHP7a8bzInO61eR5N3BtsP3CPenXWYwfPTP6RHznyspaaq6pKWAbzvFfp5Shx7GW8XS+5baFpKWAb6VYehefiMa47m47unp4TXl5wNulXRS9bqaHEl7AXcS17T3LjObnFajpvwC/0NwP0mfT6WApE2AA5xiZ1Rd7xtxKv41LU3C8M+qq8/Vra4bwmtmdsYw/zfSaol4DfZ+EXM2RdL8hDOPmAd1q0PK93yUCABmdjT+NO9GfBV4TNIxksbVHUzSHJJ2kjSZ4AaJ2VmD33DVwsxm4vf5ApwnyXtA+C4kTSDUI/YyrHusWtNhEWN+XtJp1eFnNFUY6RX4O3L/rNmwXjWc1+cee6jMs075RSRdEjFvY2WCa/Qu4qNDWkW59PIO20WKJ08qn9P8BJ/QzZL+JukCSftIGlf5VJsiaV1J+0q6FHid8Cq+Zg19rjCzOtEwUZjZT/GH+M0BXCDpzBhXgqS5JJ0GXI6/3vZPzKyp793MjgU81doGmATcX50/uJG0DSHJ61NO0WeIe8j0KzGRMJtLuklSrYbXkr5BOOfwPlAH0yq3oxjsAczsv4FzE+gymHkIIWVHAjcDb0l6TdJTku6XdKukP0h6UtIMhVz5W4AfA5sm0mH3ROPEENtxYwdgqqQjqyL0LZG0A+EBMSlivmdo/+Az9sG+FDBF0uWS2rq3kpaSdD3h9zKmCuDuTVw8I44qCipmxzweeKR6M16iXaGq7dgBkv5KeDur21l9YUnNIktGjMFO1TV9N2A18laSm7P6LJZxjgG2d9bvTYqZ3S7pWOJOoecjhAfuI+l24BHgcWAq4c1j0eqzJmHnWefsYNfK5dESM7tU0pnAlyPnmgBMkPQU4fX5ccKu/WnCmhcBlieEmo6OnAPgUjNL9rrfR5xOXDLWbITf070kTSc8/G8iJBz9k9DAZGnC79ziwHLkKfR1uaTDCZ1y3iJsRues7mUx2IMxs9cq3/ONhC9NP7OnmXW93omZ7V25AurEpK5dU74ZPzMzb8jjboR09+VqzPux6pODacCubVzX7wbgXfqb2cWS7qNeEa5R1af2OVQEcxPqeQ/mBsKbQzl0HIqZTSfcqCmpxuwCe5rZcd1WYhBfIOyQe40zzcwdflW5GSYQdsW9xnPAZ8ysnUP0kRaHPUDs20+v0+8P2FkkffJUBWHGE+cP6zY795ixHvAtjgMe6rYugzjXzHaMFa5cTePJn97s4QVgnMMN1u8GoKH+VfOBXjlsPT7hWP1+v2aR/FXBzN42s4nA3kBb/s0uMw0YUyUC9RyV0R4LnN1tXQgF67erO0hlGFchuNC6zYPAOmb2uENmpO6wMbP98SdwpeQlYAMz2wN/uOFwFIPdiiqUazS9XTznUGDFYdKPewYze8vMdgB2oTsPwVeBzVIWrDezl8zsM8BBqcaM4HgzG21mf+6iDj2Hme1G8zj0XFxP+D7eUP39XeUOIikGux3M7HEzW5tw2JS7a4uH04HFzOyAfgrfMrOTCUkCjUp+5uJawpfoshyDm9mBhFTnTvrqnwc2r3ZxMfS7AWipf3VGsQMwtKBXDu4HtjOzDc3shUH/fhRx8ftD6ff7NYuOnJ6a2YnARwmxzd30x/4aWMHMdjazXvKhto2ZTTWzcYTwtZzRLGcRXEUbmZk3ddmFmU02s+WBzxHSk3NxP7CjmS1sZpdmnGdEYGZnA8sAJ2Wa4iyCO2qMmb0rl6MKGd0KiK2WOeD66eUokWmei7vy5JG0NLAxoUD++qTvMDGYW4GLgVO9tWf7gapOxiTCL7Y3o28wbwCTCYlKJ5lZbLPl2khajBBetyn1Y3YfAG4Hzjezm2qOBcwqJOXJB/izmaXyxw7VZS78Ra2ONjPXG29V62Mnglsupsrmm4QO63cD9wFXt9u1piq5egywvWO+J4FjzezYqvjbPA7Ze83s9Tb02ou4CqADzCBsiqa1K9ATrwpVltL6hC/nssDKEcP8FZhOaOd1b/W5zfuL2e9UfRhXIFQBG807f1H/QUieGfx5ErjDzGJaenWEqtzqioR1jead6fMiGIPBa3qREF46xcze6Ky2I58qi3Y1wgZhDI13sH8nvNHcDdxvZt5yC43mXQr4UjXnQJu/GcCfCd/7pwm/z082qM2ehcpoT4wUP9C7iegJg90ISQsCCxCy2Br9Qvwv4UR5eqduTqFQKBQKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhUKhUCgUCoVCoVAoFAqFQqFQKBQKhUKhUCgUCoVCodDD/B/LoyJw1KuskwAAAABJRU5ErkJggg==")} .marca i.lg-n{background-image:url("data:image/png;base64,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")}
+.marca .lg-n{display:none} .bg-naranja .lg-b,.bg-salmon .lg-b,.bg-claro .lg-b{display:none!important} .bg-naranja .lg-n,.bg-salmon .lg-n,.bg-claro .lg-n{display:inline-block!important}
+
+/* entrada escalonada */
+[data-in]{opacity:0;transform:translateY(5cqw)}
+.card.on [data-in]{animation:entra .7s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d,0) * 1ms)}
+@keyframes entra{to{opacity:1;transform:none}}
+
+/* portada */
+.c-portada .anio{font-size:33cqw;color:var(--naranja);margin:6cqw 0 0;display:flex;overflow:hidden;height:30cqw}
+.c-portada .anio span{display:inline-block;transform:translateY(105%)}
+.card.on.c-portada .anio span{animation:sube .8s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d) * 1ms)}
+@keyframes sube{to{transform:none}}
+.franja{display:flex;height:2.4cqw;margin:4cqw 0 0;border-radius:2cqw;overflow:hidden}
+.franja i{flex:1;transform:scaleX(0);transform-origin:left}
+.card.on .franja i{animation:crece .5s ease-out forwards;animation-delay:calc(var(--d) * 1ms)}
+@keyframes crece{to{transform:scaleX(1)}}
+.c-portada .h{font-size:10.5cqw;margin-top:auto}
+.c-portada .line{margin:4cqw 0 6cqw;color:rgba(246,246,247,.85)}
+.btn-actor{position:relative;z-index:15;align-self:flex-start;margin:0 0 7cqw;font-size:4cqw;font-weight:800;color:var(--negro);background:var(--agua);border:0;border-radius:99px;padding:3cqw 5.5cqw;cursor:pointer}
+
+/* titular: pregunta y, después, la respuesta */
+.c-titular{justify-content:center}
+.c-titular .kick{margin-bottom:6cqw}
+.c-titular .q{font-size:8.2cqw;font-weight:700;line-height:1.16;max-width:82cqw}
+.c-titular .r{font-size:15.5cqw;font-weight:900;letter-spacing:-.035em;line-height:.94;margin-top:9cqw;color:var(--naranja)}
+.c-titular .r.m{font-size:12.5cqw}
+.c-titular .r[data-in]{transform:translateY(6cqw) scale(.94)}
+.c-titular .marca{position:absolute;left:8cqw;right:8cqw;bottom:9cqw}
+
+/* dato grande */
+.c-dato .mega{font-size:44cqw;margin-top:9cqw}
+.c-dato .mega.s{font-size:30cqw}
+.c-dato .mega small{font-size:13cqw;letter-spacing:-.02em;margin-left:1.5cqw}
+.c-dato .line{margin-top:5cqw;max-width:80cqw}
+
+/* barras */
+.barras{margin-top:auto;margin-bottom:8cqw;display:grid;gap:3.6cqw}
+.barra .n{font-size:4cqw;font-weight:800;display:flex;justify-content:space-between;gap:3cqw;margin-bottom:1.4cqw}
+.barra .t{height:5.2cqw;border-radius:3cqw;background:rgba(29,29,30,.13);overflow:hidden}
+.bg-negro .barra .t,.bg-violeta .barra .t{background:rgba(255,255,255,.16)}
+.barra .t b{display:block;height:100%;width:0;border-radius:3cqw;background:var(--negro);transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.bg-violeta .barra .t b{background:#fff}
+.bg-claro .barra .t b{background:var(--naranja)}
+.barra .t b.sec{opacity:.45}
+
+/* bloques por nivel (tres primeros de cada nivel) */
+.niveles{margin-top:auto;margin-bottom:6cqw;padding-top:4cqw;display:grid;gap:4.6cqw}
+.nivel .nt{font-size:3cqw;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-bottom:2cqw}
+.nivel .fila{display:grid;grid-template-columns:38cqw 1fr 8cqw;align-items:center;gap:2.4cqw;margin-bottom:1.6cqw}
+.nivel .fila .a{font-size:3.7cqw;font-weight:700;line-height:1.12}
+.nivel .fila .v{font-size:3.7cqw;font-weight:800;text-align:right}
+.nivel .fila .t{height:3.6cqw;border-radius:2cqw;background:rgba(29,29,30,.13);overflow:hidden}
+.bg-violeta .nivel .fila .t,.bg-negro .nivel .fila .t{background:rgba(255,255,255,.16)}
+.nivel .fila .t b{display:block;height:100%;width:0;border-radius:2cqw;background:var(--negro);transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.bg-violeta .nivel .fila .t b{background:#fff}
+.bg-claro .nivel .fila .t b{background:var(--naranja)}
+.nivel .fila.dest .a{font-weight:900}
+.c-niv .h{font-size:10.5cqw;margin-top:5cqw}
+.c-niv .line{font-size:4.4cqw;margin-top:4cqw}
+
+/* puestos que suben */
+.c-puestos .h{font-size:12cqw;margin-top:6cqw}
+.c-puestos .h em{font-style:normal;color:var(--amarillo)}
+.carril{margin-top:auto;margin-bottom:6cqw;position:relative;height:84cqw}
+.carril .col{position:absolute;top:0;bottom:0;font-size:3cqw;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.8}
+.carril .col.a{left:0} .carril .col.b{right:0;text-align:right}
+.carril .eje{position:absolute;left:0;right:0;top:9cqw;bottom:0}
+.carril .p{position:absolute;left:0;right:0;height:1px;background:rgba(255,255,255,.18)}
+.carril .p span{position:absolute;left:50%;transform:translate(-50%,-50%);font-size:3cqw;font-weight:700;opacity:.55}
+.ficha{position:absolute;left:0;display:flex;align-items:center;gap:2.4cqw;transform:translateY(-50%);transition:left 1.8s cubic-bezier(.65,0,.35,1),top 1.8s cubic-bezier(.65,0,.35,1)}
+.ficha .dot{width:7.2cqw;height:7.2cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:3.6cqw;font-weight:900;flex:none}
+.ficha.f1,.ficha.f2{z-index:3}
+.ficha.fo{z-index:1}
+.ficha.fo .dot{width:5cqw;height:5cqw;font-size:2.6cqw;font-weight:800;background:rgba(255,255,255,.22);color:#fff}
+.ficha.fo .nm{font-size:3.1cqw;font-weight:600;opacity:.72}
+.carril .p span{display:none}
+.ficha .nm{font-size:4.4cqw;font-weight:800;white-space:nowrap}
+.ficha.f1 .dot{background:var(--amarillo);color:var(--negro)}
+.ficha.f2 .dot{background:#fff;color:var(--violeta)}
+.c-puestos .line{font-size:4.6cqw}
+
+/* pares (debate y difusión) */
+.pares{margin-top:auto;margin-bottom:6cqw;display:grid;gap:4.6cqw}
+.par .n{font-size:4cqw;font-weight:800;margin-bottom:1.6cqw}
+.par .r{display:grid;grid-template-columns:1fr 8cqw;gap:2cqw;align-items:center;margin-bottom:1.2cqw}
+.par .t{height:3.8cqw;border-radius:2cqw;background:rgba(29,29,30,.13);overflow:hidden}
+.par .t b{display:block;height:100%;width:0;border-radius:2cqw;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.par .v{font-size:3.6cqw;font-weight:800;text-align:right}
+.leyenda{display:flex;gap:5cqw;font-size:3.4cqw;font-weight:800;margin-bottom:4cqw}
+.leyenda i{display:inline-block;width:3.4cqw;height:3.4cqw;border-radius:1cqw;margin-right:1.6cqw;vertical-align:-.4cqw}
+
+/* grilla mes a mes */
+.grilla{margin-top:auto;margin-bottom:6cqw;display:grid;grid-template-columns:9cqw repeat(3,1fr);gap:1.6cqw 1.6cqw;font-size:3.4cqw;font-weight:800}
+.grilla .hd{font-size:2.6cqw;letter-spacing:.12em;text-transform:uppercase;text-align:center;opacity:.75;padding-bottom:1cqw}
+.grilla .ms{font-size:2.8cqw;letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;opacity:.8}
+.grilla .c{height:7cqw;border-radius:1.4cqw;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.6);transition:opacity .35s,transform .35s;line-height:1;text-align:center;font-size:3.3cqw;flex-direction:column}
+.grilla .c.v{opacity:1;transform:none}
+.grilla .c small{display:block;font-size:2cqw;font-weight:700;letter-spacing:.06em;margin-top:.4cqw}
+
+/* mujeres y varones */
+.genero{margin-top:auto;margin-bottom:5cqw;display:grid;gap:4cqw}
+.genero .g .n{font-size:4cqw;font-weight:800;margin-bottom:1.4cqw}
+.genero .g .r{display:grid;grid-template-columns:1fr 8cqw;gap:2cqw;align-items:center;margin-bottom:1.1cqw}
+.genero .t{height:3.8cqw;border-radius:2cqw;background:rgba(29,29,30,.10);overflow:hidden}
+.genero .t b{display:block;height:100%;width:0;border-radius:2cqw;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.genero .t b.m{background:var(--amarillo);box-shadow:inset 0 0 0 1px rgba(29,29,30,.25)}
+.genero .t b.v{background:var(--violeta)}
+.genero .v{font-size:3.6cqw;font-weight:800;text-align:right}
+
+/* cambio respecto de 2025 */
+.chips{margin-top:auto;margin-bottom:7cqw;display:grid;gap:4cqw}
+.chips .tt{font-size:3cqw;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.75;margin-bottom:2cqw}
+.chips .cs{display:flex;flex-wrap:wrap;gap:2cqw}
+.chips .cs span{font-size:3.7cqw;font-weight:700;background:rgba(29,29,30,.12);border-radius:99px;padding:1.8cqw 3.4cqw}
+.chips .cs span b{font-weight:900;margin-left:1.4cqw}
+
+/* cierre */
+.c-cierre{justify-content:center;align-items:flex-start}
+.c-cierre .h{font-size:13cqw;margin-top:6cqw}
+.c-cierre .line{margin-top:5cqw;color:rgba(246,246,247,.85)}
+.c-cierre .logo-cierre{height:10cqw;width:auto;margin-top:10cqw}
+
+/* año de un actor */
+.c-actor .puestos5{margin-top:auto;margin-bottom:6cqw;display:grid;gap:3.6cqw}
+.puestos5 .r{display:grid;grid-template-columns:13cqw 1fr;gap:3cqw;align-items:center}
+.puestos5 .pz{font-size:8.5cqw;font-weight:900;letter-spacing:-.03em;line-height:1}
+.puestos5 .md{font-size:3.9cqw;font-weight:800;margin-bottom:1.2cqw;display:flex;justify-content:space-between}
+.puestos5 .t{height:3.2cqw;border-radius:2cqw;background:rgba(255,255,255,.18);overflow:hidden}
+.bg-claro .puestos5 .t,.bg-salmon .puestos5 .t,.bg-naranja .puestos5 .t{background:rgba(29,29,30,.13)}
+.puestos5 .t b{display:block;height:100%;width:0;border-radius:2cqw;background:currentColor;transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.c-actor .h{font-size:10cqw;margin-top:5cqw}
+
+
+/* emociones con y sin virales */
+.c-emo .h{font-size:10cqw;margin-top:5cqw}
+.c-emo .modo{display:inline-flex;margin-top:6cqw;border-radius:99px;background:rgba(255,255,255,.14);padding:1cqw;align-self:flex-start}
+.c-emo .modo span{font-size:3.1cqw;font-weight:800;white-space:nowrap;padding:1.8cqw 3cqw;border-radius:99px;opacity:.7;transition:background .4s,color .4s,opacity .4s}
+.c-emo .modo span.on{background:#fff;color:var(--violeta);opacity:1}
+.emos{margin-top:auto;display:grid;gap:5cqw;margin-bottom:4cqw}
+.emos .e .n{font-size:4.4cqw;font-weight:800;margin-bottom:1.8cqw}
+.emos .e .r{display:grid;grid-template-columns:1fr 12cqw;gap:2cqw;align-items:center;margin-bottom:1.4cqw}
+.emos .t{height:5cqw;border-radius:3cqw;background:rgba(255,255,255,.16);overflow:hidden}
+.emos .t b{display:block;height:100%;width:0;border-radius:3cqw;transition:width 1.4s cubic-bezier(.65,0,.35,1)}
+.emos .v{font-size:4.4cqw;font-weight:900;text-align:right;font-variant-numeric:tabular-nums}
+.c-emo .line{font-size:4.3cqw;margin-bottom:5cqw}
+.c-emo .leyenda{margin-bottom:3cqw}
+/* emoción de un actor */
+.c-aemo .palabra{font-size:12cqw;font-weight:900;letter-spacing:-.03em;line-height:1;margin-top:9cqw}
+.c-aemo .pila{display:flex;height:7cqw;border-radius:2cqw;overflow:hidden;margin-top:auto;margin-bottom:3cqw}
+.c-aemo .pila i{display:block;height:100%;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.c-aemo .lg{display:flex;flex-wrap:wrap;gap:1.6cqw 4cqw;font-size:3.2cqw;font-weight:700;margin-bottom:7cqw;opacity:.9}
+.c-aemo .lg i{display:inline-block;width:3cqw;height:3cqw;border-radius:.8cqw;margin-right:1.4cqw;vertical-align:-.3cqw}
+.c-aemo .line{margin-top:5cqw}
+/* controles */
+.tap{position:absolute;top:0;bottom:0;z-index:10}
+.tap.izq{left:0;width:32%} .tap.der{right:0;width:68%}
+.fin{position:absolute;inset:0;z-index:30;display:none;align-items:center;justify-content:center;flex-direction:column;gap:4cqw;background:rgba(13,13,14,.78);backdrop-filter:blur(4px)}
+.fin.on{display:flex}
+.fin button,.elige .cerrar{font-size:4.4cqw;font-weight:800;line-height:1;color:var(--negro);background:#fff;border:0;border-radius:99px;padding:4cqw 8cqw;cursor:pointer;min-width:58cqw}
+.fin button.sec{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+.fin button.ac{background:var(--agua)}
+.pausa{position:absolute;top:7cqw;right:4cqw;z-index:21;font-size:3cqw;font-weight:800;letter-spacing:.12em;color:#fff;opacity:0;transition:opacity .2s}
+.stage.paused .pausa{opacity:.8}
+
+/* selector de actor */
+.elige{position:absolute;inset:0;z-index:40;background:var(--negro);color:var(--blanco);padding:10cqw 7cqw 7cqw;display:none;flex-direction:column;overflow-y:auto}
+.elige.on{display:flex}
+.elige .kick{color:var(--naranja)}
+.elige .h{font-size:9cqw;margin:3cqw 0 5cqw}
+.elige .grupo{margin-bottom:4cqw}
+.elige .grupo .nt{font-size:3cqw;font-weight:800;letter-spacing:.14em;text-transform:uppercase;opacity:.7;margin-bottom:2.4cqw}
+.elige .grupo .bs{display:flex;flex-wrap:wrap;gap:1.8cqw}
+.elige .grupo button{font-size:3.6cqw;font-weight:700;color:var(--blanco);background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.28);border-radius:99px;padding:2cqw 3.4cqw;cursor:pointer}
+.elige .grupo button:active,.elige .grupo button:hover{background:var(--naranja);border-color:var(--naranja);color:var(--negro)}
+.elige .cerrar{margin-top:auto;align-self:center;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+
+@media (prefers-reduced-motion: reduce){
+  .card,.card.va,.card.sale{transition:none!important;transform:none!important;filter:none!important;box-shadow:none!important}
+  .card.sale{visibility:hidden}
+  .emos .t b,.c-aemo .pila i{transition:none!important}
+  [data-in],.c-portada .anio span,.franja i{animation:none!important;opacity:1!important;transform:none!important}
+  .barra .t b,.ficha,.nivel .fila .t b,.par .t b,.genero .t b,.puestos5 .t b,.grilla .c{transition:none!important}
+}
+</style>
+</head>
+<body>
+<div class="stage" id="stage" aria-roledescription="historias">
+  <div class="prog" id="prog"></div>
+  <div class="pausa">PAUSA</div>
+
+  <div id="principal">
+  <!-- portada -->
+  <section class="card bg-negro c-portada" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Córdoba en redes</p>
+    <div class="anio mega"><span style="--d:250">2</span><span style="--d:330">0</span><span style="--d:410">2</span><span style="--d:490">6</span></div>
+    <div class="franja"><i style="background:var(--naranja);--d:700"></i><i style="background:var(--violeta);--d:800"></i><i style="background:var(--agua);--d:900"></i><i style="background:var(--amarillo);--d:1000"></i><i style="background:var(--salmon);--d:1100"></i></div>
+    <h1 class="h" data-in style="--d:1300">Así se habló de política en las redes</h1>
+    <p class="line" data-in style="--d:1600">Los actores que marcaron la conversación digital de Córdoba, de enero a noviembre.</p>
+    <button class="btn-actor" data-in style="--d:2000" type="button" data-elegir>Elegí un actor y mirá su año</button>
+    <div class="marca" data-in style="--d:1800"><span>Sicchar · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- agenda de medios -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Agenda de medios</p>
+    <p class="q" data-in style="--d:300">En los posteos de los medios, los más presentes del año fueron…</p>
+    <p class="r m" data-in style="--d:2300">Milei, Llaryora y Quinteros</p>
+    <div class="marca" data-in style="--d:2600"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-salmon c-niv" data-dur="9000" data-anim="niveles" data-med="ag">
+    <p class="kick" data-in style="--d:100">Agenda de medios</p>
+    <h2 class="h" data-in style="--d:250">Cada uno encabezó su nivel</h2>
+    <p class="line" data-in style="--d:400">Bullrich fue segunda entre los nacionales, con un índice de 9.</p>
+    <div class="niveles" data-in style="--d:550"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- debate -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Debate</p>
+    <p class="q" data-in style="--d:300">Pero estar en la agenda no es lo mismo que generar debate. Después de Milei, la más debatida entre los nacionales fue…</p>
+    <p class="r m" data-in style="--d:2400">Cristina Fernández de Kirchner</p>
+    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-violeta c-niv" data-dur="9000" data-anim="niveles" data-med="deb">
+    <p class="kick" data-in style="--d:100">Debate</p>
+    <h2 class="h" data-in style="--d:250">Passerini, 60 en la ciudad</h2>
+    <p class="line" data-in style="--d:400">En la ciudad, Passerini reunió más de la mitad del debate de Quinteros.</p>
+    <div class="niveles" data-in style="--d:550"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- difusión -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Difusión · Ciudad de Córdoba</p>
+    <p class="q" data-in style="--d:300">Y en la ciudad, el actor cuyos posteos más se compartieron fue…</p>
+    <p class="r" data-in style="--d:2300">Juan Pablo Quinteros</p>
+    <div class="marca" data-in style="--d:2600"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-naranja c-dato" data-dur="9000" data-anim="barras">
+    <p class="kick" data-in style="--d:100">Difusión · Ciudad de Córdoba</p>
+    <div class="mega" data-in style="--d:250"><span class="cnt" data-to="6">1</span><small>veces</small></div>
+    <p class="line" data-in style="--d:500">Los posteos sobre Quinteros se compartieron seis veces más que los de Passerini.</p>
+    <div class="barras" data-in style="--d:700">
+      <div class="barra"><div class="n"><span>Juan Pablo Quinteros</span><span>100</span></div><div class="t"><b data-w="100"></b></div></div>
+      <div class="barra"><div class="n"><span>Daniel Passerini</span><span>16</span></div><div class="t"><b data-w="16"></b></div></div>
+    </div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- adhesión -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Adhesión</p>
+    <p class="q" data-in style="--d:300">En los me gusta, después de Milei, la que más reunió entre los nacionales fue…</p>
+    <p class="r" data-in style="--d:2400">Patricia Bullrich</p>
+    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-claro c-niv" data-dur="9000" data-anim="niveles" data-med="adh">
+    <p class="kick" data-in style="--d:100">Adhesión</p>
+    <h2 class="h" data-in style="--d:250">Quinteros, cinco veces Passerini</h2>
+    <p class="line" data-in style="--d:400">Entre los provinciales, Juez y De Loredo quedaron con el mismo índice.</p>
+    <div class="niveles" data-in style="--d:550"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- más hablado que publicado -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Más hablado que publicado</p>
+    <p class="q" data-in style="--d:300">Los usuarios también eligieron de quién hablar. Entre los nacionales, el que más subió respecto de su lugar en los medios fue…</p>
+    <p class="r" data-in style="--d:2500">Mauricio Macri</p>
+    <div class="marca" data-in style="--d:2800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-violeta c-puestos" data-dur="9500" data-anim="puestos">
+    <p class="kick" data-in style="--d:100">Más hablado que publicado</p>
+    <h2 class="h" data-in style="--d:250">Macri, del <em>8.º</em> al <em>3.º</em></h2>
+    <div class="carril" data-in style="--d:450">
+      <div class="col a">En los medios</div><div class="col b">Entre los usuarios</div>
+      <div class="eje" id="eje"></div>
+    </div>
+    <p class="line" data-in style="--d:600">Los usuarios nombraron a Macri y a Massa mucho más de lo que los publicaron los medios.</p>
+    <div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- mes a mes -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Mes a mes</p>
+    <p class="q" data-in style="--d:300">Si se mira mes a mes, en la ciudad el más nombrado por los usuarios casi todo el año fue…</p>
+    <p class="r" data-in style="--d:2400">Daniel Passerini</p>
+    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-claro c-niv" data-dur="9500" data-anim="grilla">
+    <p class="kick" data-in style="--d:100">Mes a mes</p>
+    <h2 class="h" data-in style="--d:250">Milei y Llaryora, los once meses</h2>
+    <div class="grilla" id="v_grilla" data-in style="--d:450"></div>
+    <div class="marca" data-in style="--d:700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- mujeres y varones -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Mujeres y varones</p>
+    <p class="q" data-in style="--d:300">Pero no todos nombraron a los mismos. En la ciudad, las mujeres eligieron a Quinteros. Los varones, en cambio, a…</p>
+    <p class="r" data-in style="--d:2500">Daniel Passerini</p>
+    <div class="marca" data-in style="--d:2800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-claro c-niv" data-dur="9000" data-anim="genero">
+    <p class="kick" data-in style="--d:100">Mujeres y varones</p>
+    <h2 class="h" data-in style="--d:250">La ciudad, dividida</h2>
+    <div class="genero" id="v_genero" data-in style="--d:450"></div>
+    <div class="leyenda" data-in style="--d:600"><span><i style="background:var(--amarillo);box-shadow:inset 0 0 0 1px rgba(29,29,30,.3)"></i>Mujeres</span><span><i style="background:var(--violeta)"></i>Varones</span></div>
+    <div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- emociones -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Emociones</p>
+    <p class="q" data-in style="--d:300">Más allá de quién los nombró, la emoción que más despertaron los actores políticos fue…</p>
+    <p class="r" data-in style="--d:2400;font-size:11.5cqw">El descreimiento</p>
+    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-violeta c-emo" data-dur="11000" data-anim="emo">
+    <p class="kick" data-in style="--d:100">Emociones</p>
+    <h2 class="h" data-in style="--d:250">La simpatía se duplicó</h2>
+    <div class="modo" data-in style="--d:450"><span class="m0 on">En la reacción habitual</span><span class="m1">Con todos los posteos</span></div>
+    <div class="emos" id="v_emo" data-in style="--d:550"></div>
+    <div class="leyenda" data-in style="--d:650"><span><i style="background:var(--naranja)"></i>Simpatía</span><span><i style="background:var(--amarillo)"></i>Descreimiento</span></div>
+    <p class="line" data-in style="--d:750" id="emo_line">Al sumar los posteos virales, Quinteros fue el único actor en el que la simpatía superó al descreimiento.</p>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- cambio respecto de 2025 -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Cambio respecto de 2025</p>
+    <p class="q" data-in style="--d:300">Por último, frente a 2025, el actor cuyo debate más creció fue…</p>
+    <p class="r" data-in style="--d:2300">Juan Pablo Quinteros</p>
+    <div class="marca" data-in style="--d:2600"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-naranja c-dato" data-dur="9000" data-anim="cambio">
+    <p class="kick" data-in style="--d:100">Cambio respecto de 2025</p>
+    <div class="mega s" data-in style="--d:250"><span class="dec" data-to="3.6">1,0</span><small>veces</small></div>
+    <p class="line" data-in style="--d:450">El debate sobre Quinteros fue tres veces y media el de 2025.</p>
+    <div class="chips" id="v_chips" data-in style="--d:650"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- cierre -->
+  <section class="card bg-negro c-cierre" data-dur="6000">
+    <p class="kick" data-in style="--d:100">Córdoba en redes</p>
+    <h2 class="h" data-in style="--d:300">Así fue 2026 en la conversación digital</h2>
+    <p class="line" data-in style="--d:600">Enero a noviembre de 2026.</p>
+    <img class="logo-cierre" data-in style="--d:900" src="data:image/png;base64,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" alt="Sicchar">
+  </section>
+  </div>
+
+  <div id="actor"></div>
+
+  <div class="tap izq" id="tapL" aria-label="Anterior"></div>
+  <div class="tap der" id="tapR" aria-label="Siguiente"></div>
+  <div class="fin" id="fin"></div>
+  <div class="elige" id="elige">
+    <p class="kick">Elegí un actor</p>
+    <h2 class="h">Mirá su año en la conversación</h2>
+    <div id="grupos"></div>
+    <button class="cerrar" type="button" id="cerrarElige">Volver</button>
+  </div>
+</div>
+
+<script id="datos" type="application/json">{"medidas": {"ag": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Patricia Bullrich", "idx": 9}, {"actor": "Cristina Fernández de Kirchner", "idx": 8}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 18}, {"actor": "Rodrigo de Loredo", "idx": 15}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 45}, {"actor": "Miguel Siciliano", "idx": 15}]}, "usu": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 21}, {"actor": "Mauricio Macri", "idx": 13}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 8}, {"actor": "Gabriel Bornoroni", "idx": 6}], "Ciudad": [{"actor": "Daniel Passerini", "idx": 100}, {"actor": "Juan Pablo Quinteros", "idx": 91}, {"actor": "Miguel Siciliano", "idx": 7}]}, "deb": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 14}, {"actor": "Axel Kicillof", "idx": 10}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 32}, {"actor": "Rodrigo de Loredo", "idx": 21}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 60}, {"actor": "Myriam Prunotto", "idx": 13}]}, "dif": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 8}, {"actor": "Karina Milei", "idx": 6}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 27}, {"actor": "Gabriel Bornoroni", "idx": 11}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 16}, {"actor": "Miguel Siciliano", "idx": 3}]}, "adh": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Patricia Bullrich", "idx": 11}, {"actor": "Cristina Fernández de Kirchner", "idx": 9}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 13}, {"actor": "Rodrigo de Loredo", "idx": 13}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 19}, {"actor": "Miguel Siciliano", "idx": 3}]}}, "sube": [{"nivel": "Nacional", "actor": "Mauricio Macri", "ag": 8, "us": 3}, {"nivel": "Nacional", "actor": "Sergio Massa", "ag": 9, "us": 4}, {"nivel": "Nacional", "actor": "Victoria Villarruel", "ag": 6, "us": 9}, {"nivel": "Nacional", "actor": "Patricia Bullrich", "ag": 2, "us": 6}, {"nivel": "Nacional", "actor": "Karina Milei", "ag": 4, "us": 8}], "sube_todos": [{"actor": "Javier Milei", "corto": "Milei", "ag": 1, "us": 1}, {"actor": "Patricia Bullrich", "corto": "Bullrich", "ag": 2, "us": 6}, {"actor": "Cristina Fernández de Kirchner", "corto": "Cristina F. de Kirchner", "ag": 3, "us": 2}, {"actor": "Karina Milei", "corto": "Karina Milei", "ag": 4, "us": 8}, {"actor": "Axel Kicillof", "corto": "Kicillof", "ag": 5, "us": 5}, {"actor": "Victoria Villarruel", "corto": "Villarruel", "ag": 6, "us": 9}, {"actor": "Juan Schiaretti", "corto": "Schiaretti", "ag": 7, "us": 7}, {"actor": "Mauricio Macri", "corto": "Macri", "ag": 8, "us": 3}, {"actor": "Sergio Massa", "corto": "Massa", "ag": 9, "us": 4}, {"actor": "Myriam Bregman", "corto": "Bregman", "ag": 10, "us": 10}], "meses": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre"], "lider": {"Nacional": [{"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}], "Provincial": [{"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Rodrigo de Loredo", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Gabriel Bornoroni", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Rodrigo de Loredo", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Gabriel Bornoroni", "empate": false}], "Ciudad": [{"a": "Quinteros", "b": "Passerini", "empate": false}, {"a": "Quinteros", "b": "Passerini", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}]}, "genero": {"Nacional": [{"actor": "Javier Milei", "m": 100, "v": 100}, {"actor": "Cristina Fernández de Kirchner", "m": 17, "v": 17}, {"actor": "Mauricio Macri", "m": 9, "v": 11}], "Provincial": [{"actor": "Martín Llaryora", "m": 100, "v": 100}, {"actor": "Luis Juez", "m": 10, "v": 9}, {"actor": "Gabriel Bornoroni", "m": 8, "v": 7}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "m": 100, "v": 98}, {"actor": "Daniel Passerini", "m": 76, "v": 100}, {"actor": "Miguel Siciliano", "m": 6, "v": 11}]}, "cambio": {"crece": [{"actor": "Juan Pablo Quinteros", "nivel": "Ciudad", "lo": 3.52, "hi": 3.62, "mid": 3.57, "lectura": "crece"}, {"actor": "Myriam Prunotto", "nivel": "Ciudad", "lo": 2.56, "hi": 3.29, "mid": 2.9, "lectura": "crece"}, {"actor": "Luis Juez", "nivel": "Provincial", "lo": 1.34, "hi": 1.97, "mid": 1.63, "lectura": "crece"}, {"actor": "Gabriel Bornoroni", "nivel": "Provincial", "lo": 1.32, "hi": 1.38, "mid": 1.35, "lectura": "crece"}], "cae": [{"actor": "Karina Milei", "nivel": "Nacional", "lo": 0.37, "hi": 0.42, "mid": 0.4, "lectura": "cae"}, {"actor": "Cristina Fernández de Kirchner", "nivel": "Nacional", "lo": 0.44, "hi": 0.5, "mid": 0.47, "lectura": "cae"}, {"actor": "Axel Kicillof", "nivel": "Nacional", "lo": 0.57, "hi": 0.65, "mid": 0.61, "lectura": "cae"}, {"actor": "Javier Milei", "nivel": "Nacional", "lo": 0.68, "hi": 0.72, "mid": 0.7, "lectura": "cae"}]}, "actores": [{"nivel": "Nacional", "actor": "Javier Milei", "corto": "Milei", "ag": [1, 100], "usu": [1, 100], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100], "cambio": {"mid": 0.7, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Patricia Bullrich", "corto": "Bullrich", "ag": [2, 9], "usu": [6, 3], "deb": [5, 5], "dif": [4, 6], "adh": [2, 11]}, {"nivel": "Nacional", "actor": "Cristina Fernández de Kirchner", "corto": "Cristina Fernández de Kirchner", "ag": [3, 8], "usu": [2, 21], "deb": [2, 14], "dif": [2, 8], "adh": [3, 9], "cambio": {"mid": 0.47, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Karina Milei", "corto": "Karina Milei", "ag": [4, 7], "usu": [8, 1], "deb": [4, 5], "dif": [3, 6], "adh": [4, 6], "cambio": {"mid": 0.4, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Axel Kicillof", "corto": "Kicillof", "ag": [5, 5], "usu": [5, 4], "deb": [3, 10], "dif": [5, 3], "adh": [6, 4], "cambio": {"mid": 0.61, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Victoria Villarruel", "corto": "Villarruel", "ag": [6, 4], "usu": [9, 1], "deb": [9, 2], "dif": [7, 2], "adh": [5, 5]}, {"nivel": "Nacional", "actor": "Juan Schiaretti", "corto": "Schiaretti", "ag": [7, 4], "usu": [7, 2], "deb": [8, 2], "dif": [6, 2], "adh": [8, 2]}, {"nivel": "Nacional", "actor": "Mauricio Macri", "corto": "Macri", "ag": [8, 4], "usu": [3, 13], "deb": [6, 5], "dif": [9, 1], "adh": [10, 2]}, {"nivel": "Nacional", "actor": "Sergio Massa", "corto": "Massa", "ag": [9, 2], "usu": [4, 5], "deb": [7, 3], "dif": [8, 1], "adh": [9, 2]}, {"nivel": "Nacional", "actor": "Myriam Bregman", "corto": "Bregman", "ag": [10, 1], "usu": [10, 1], "deb": [10, 1], "dif": [10, 1], "adh": [7, 2]}, {"nivel": "Provincial", "actor": "Martín Llaryora", "corto": "Llaryora", "ag": [1, 100], "usu": [1, 100], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100]}, {"nivel": "Provincial", "actor": "Luis Juez", "corto": "Juez", "ag": [2, 18], "usu": [2, 8], "deb": [2, 32], "dif": [2, 27], "adh": [2, 13], "cambio": {"mid": 1.63, "lectura": "crece"}}, {"nivel": "Provincial", "actor": "Rodrigo de Loredo", "corto": "De Loredo", "ag": [3, 15], "usu": [4, 4], "deb": [3, 21], "dif": [4, 10], "adh": [3, 13]}, {"nivel": "Provincial", "actor": "Gabriel Bornoroni", "corto": "Bornoroni", "ag": [4, 13], "usu": [3, 6], "deb": [4, 17], "dif": [3, 11], "adh": [4, 10], "cambio": {"mid": 1.35, "lectura": "crece"}}, {"nivel": "Ciudad", "actor": "Juan Pablo Quinteros", "corto": "Quinteros", "ag": [1, 100], "usu": [2, 91], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100], "cambio": {"mid": 3.57, "lectura": "crece"}}, {"nivel": "Ciudad", "actor": "Daniel Passerini", "corto": "Passerini", "ag": [2, 45], "usu": [1, 100], "deb": [2, 60], "dif": [2, 16], "adh": [2, 19]}, {"nivel": "Ciudad", "actor": "Miguel Siciliano", "corto": "Siciliano", "ag": [3, 15], "usu": [3, 7], "deb": [4, 10], "dif": [3, 3], "adh": [3, 3]}, {"nivel": "Ciudad", "actor": "Myriam Prunotto", "corto": "Prunotto", "ag": [4, 12], "usu": [4, 2], "deb": [3, 13], "dif": [4, 3], "adh": [4, 1], "cambio": {"mid": 2.9, "lectura": "crece"}}], "emo": {"sin": {"Javier Milei": {"Simpatía": 17.8, "Descreimiento": 57.8, "Tristeza": 1.7, "Enojo": 20.9, "Asombro": 1.9}, "Cristina Fernández de Kirchner": {"Simpatía": 17.6, "Descreimiento": 68.6, "Tristeza": 0.6, "Enojo": 11.9, "Asombro": 1.3}, "Victoria Villarruel": {"Simpatía": 32.4, "Descreimiento": 45.2, "Tristeza": 1.0, "Enojo": 18.6, "Asombro": 2.8}, "Patricia Bullrich": {"Simpatía": 23.0, "Descreimiento": 48.5, "Tristeza": 1.9, "Enojo": 24.6, "Asombro": 2.0}, "Mauricio Macri": {"Simpatía": 12.8, "Descreimiento": 67.4, "Tristeza": 0.7, "Enojo": 18.0, "Asombro": 1.0}, "Axel Kicillof": {"Simpatía": 15.0, "Descreimiento": 75.9, "Tristeza": 0.2, "Enojo": 8.2, "Asombro": 0.7}, "Juan Schiaretti": {"Simpatía": 10.4, "Descreimiento": 48.2, "Tristeza": 1.6, "Enojo": 38.5, "Asombro": 1.2}, "Karina Milei": {"Simpatía": 16.2, "Descreimiento": 51.9, "Tristeza": 2.0, "Enojo": 27.8, "Asombro": 2.2}, "Martín Llaryora": {"Simpatía": 18.0, "Descreimiento": 57.2, "Tristeza": 7.3, "Enojo": 15.6, "Asombro": 1.9}, "Rodrigo de Loredo": {"Simpatía": 16.9, "Descreimiento": 60.5, "Tristeza": 3.1, "Enojo": 17.5, "Asombro": 2.1}, "Gabriel Bornoroni": {"Simpatía": 10.0, "Descreimiento": 61.1, "Tristeza": 1.6, "Enojo": 25.0, "Asombro": 2.2}, "Luis Juez": {"Simpatía": 8.2, "Descreimiento": 64.2, "Tristeza": 1.3, "Enojo": 23.2, "Asombro": 3.1}, "Daniel Passerini": {"Simpatía": 35.8, "Descreimiento": 48.9, "Tristeza": 0.6, "Enojo": 12.7, "Asombro": 2.0}, "Miguel Siciliano": {"Simpatía": 14.5, "Descreimiento": 64.3, "Tristeza": 1.1, "Enojo": 17.7, "Asombro": 2.4}, "Juan Pablo Quinteros": {"Simpatía": 17.8, "Descreimiento": 31.4, "Tristeza": 18.9, "Enojo": 26.5, "Asombro": 5.4}}, "con": {"Javier Milei": {"Simpatía": 19.9, "Descreimiento": 59.3, "Tristeza": 1.6, "Enojo": 17.8, "Asombro": 1.3}, "Cristina Fernández de Kirchner": {"Simpatía": 14.7, "Descreimiento": 77.9, "Tristeza": 0.4, "Enojo": 6.2, "Asombro": 0.8}, "Victoria Villarruel": {"Simpatía": 29.3, "Descreimiento": 51.8, "Tristeza": 0.8, "Enojo": 16.5, "Asombro": 1.6}, "Patricia Bullrich": {"Simpatía": 28.6, "Descreimiento": 44.4, "Tristeza": 1.5, "Enojo": 24.1, "Asombro": 1.4}, "Mauricio Macri": {"Simpatía": 9.6, "Descreimiento": 70.6, "Tristeza": 0.6, "Enojo": 18.3, "Asombro": 0.9}, "Axel Kicillof": {"Simpatía": 14.7, "Descreimiento": 74.7, "Tristeza": 0.2, "Enojo": 9.8, "Asombro": 0.5}, "Juan Schiaretti": {"Simpatía": 7.2, "Descreimiento": 70.8, "Tristeza": 0.8, "Enojo": 20.0, "Asombro": 1.3}, "Karina Milei": {"Simpatía": 12.8, "Descreimiento": 58.2, "Tristeza": 1.1, "Enojo": 26.3, "Asombro": 1.6}, "Martín Llaryora": {"Simpatía": 38.5, "Descreimiento": 44.6, "Tristeza": 3.4, "Enojo": 12.1, "Asombro": 1.3}, "Rodrigo de Loredo": {"Simpatía": 10.6, "Descreimiento": 65.7, "Tristeza": 1.9, "Enojo": 19.8, "Asombro": 2.0}, "Gabriel Bornoroni": {"Simpatía": 6.1, "Descreimiento": 70.5, "Tristeza": 1.0, "Enojo": 20.9, "Asombro": 1.6}, "Luis Juez": {"Simpatía": 4.9, "Descreimiento": 68.6, "Tristeza": 0.9, "Enojo": 23.9, "Asombro": 1.7}, "Daniel Passerini": {"Simpatía": 33.0, "Descreimiento": 52.0, "Tristeza": 0.5, "Enojo": 11.9, "Asombro": 2.6}, "Miguel Siciliano": {"Simpatía": 22.1, "Descreimiento": 59.6, "Tristeza": 0.8, "Enojo": 15.7, "Asombro": 1.9}, "Juan Pablo Quinteros": {"Simpatía": 41.3, "Descreimiento": 19.9, "Tristeza": 15.2, "Enojo": 19.6, "Asombro": 4.0}}}}</script>
+<script>
+(function(){
+const D=JSON.parse(document.getElementById("datos").textContent);
+const stage=document.getElementById("stage"), prog=document.getElementById("prog"), fin=document.getElementById("fin");
+const principal=[...document.querySelectorAll("#principal .card")], actorBox=document.getElementById("actor");
+const reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+const q=new URLSearchParams(location.search), GRABAR=q.has("grabar");
+const ES=(v,d)=>Number(v).toLocaleString("es-AR",{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+const NIV={Nacional:"Actores nacionales",Provincial:"Actores provinciales",Ciudad:"Ciudad de Córdoba"};
+const MED=[["ag","Agenda de medios"],["usu","Agenda de los usuarios"],["deb","Debate"],["dif","Difusión"],["adh","Adhesión"]];
+const timers=[]; const later=(f,ms)=>timers.push(setTimeout(f,reduce?0:ms));
+const logosHTML='<i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i>';
+
+/* ---------- contenidos que se arman con los datos ---------- */
+document.querySelectorAll(".c-niv[data-med]").forEach(c=>{
+  const m=c.dataset.med; c.querySelector(".niveles").innerHTML=["Nacional","Provincial","Ciudad"].map(nv=>'<div class="nivel"><div class="nt">'+NIV[nv]+'</div>'+
+    D.medidas[m][nv].map((r,k)=>'<div class="fila'+(k===0?' dest':'')+'"><span class="a">'+r.actor+'</span><span class="t"><b data-w="'+r.idx+'"></b></span><span class="v">'+r.idx+'</span></div>').join("")+'</div>').join("");
+});
+const COLA={"Milei":["var(--naranja)","var(--negro)"],"Llaryora":["var(--violeta)","#fff"],"Quinteros":["var(--agua)","var(--negro)"],"Passerini":["var(--salmon)","var(--negro)"]};
+(function(){ const g=document.getElementById("v_grilla"); let h='<div></div><div class="hd">Nacional</div><div class="hd">Provincial</div><div class="hd">Ciudad</div>';
+  D.meses.forEach((m,i)=>{ h+='<div class="ms">'+m.slice(0,3)+'</div>'; ["Nacional","Provincial","Ciudad"].forEach(nv=>{ const x=D.lider[nv][i], c=COLA[x.a]||["var(--gris)","#fff"];
+    h+='<div class="c" data-i="'+i+'" style="background:'+c[0]+';color:'+c[1]+'">'+x.a+(x.empate?'<small>empate</small>':'')+'</div>'; }); }); g.innerHTML=h; })();
+document.getElementById("v_genero").innerHTML=D.genero.Ciudad.map(r=>'<div class="g"><div class="n">'+r.actor+'</div>'+
+  '<div class="r"><span class="t"><b class="m" data-w="'+r.m+'"></b></span><span class="v">'+r.m+'</span></div>'+
+  '<div class="r"><span class="t"><b class="v" data-w="'+r.v+'"></b></span><span class="v">'+r.v+'</span></div></div>').join("");
+const corto=a=>({"Cristina Fernández de Kirchner":"Cristina F. de Kirchner","Juan Pablo Quinteros":"Quinteros"}[a]||a);
+document.getElementById("v_chips").innerHTML='<div><div class="tt">También creció para</div><div class="cs">'+D.cambio.crece.slice(1).map(c=>'<span>'+corto(c.actor)+'<b>'+ES(c.mid,1)+'</b></span>').join("")+'</div></div>'+
+  '<div><div class="tt">Cayó para</div><div class="cs">'+D.cambio.cae.slice().sort((a,b)=>b.mid-a.mid).map(c=>'<span>'+corto(c.actor)+'<b>'+ES(c.mid,1)+'</b></span>').join("")+'</div></div>';
+
+/* emociones: reacción habitual (sin los posteos virales) y con todos los posteos */
+const EMOA=["Juan Pablo Quinteros","Martín Llaryora"].map(n=>({actor:n,h:D.emo.sin[n],t:D.emo.con[n]})).filter(x=>x.h&&x.t);
+document.getElementById("v_emo").innerHTML=EMOA.map(x=>'<div class="e"><div class="n">'+x.actor+'</div>'+
+  '<div class="r"><span class="t"><b style="background:var(--naranja)" data-h="'+x.h["Simpatía"]+'" data-c="'+x.t["Simpatía"]+'"></b></span><span class="v" data-h="'+x.h["Simpatía"]+'" data-c="'+x.t["Simpatía"]+'">0%</span></div>'+
+  '<div class="r"><span class="t"><b style="background:var(--amarillo)" data-h="'+x.h["Descreimiento"]+'" data-c="'+x.t["Descreimiento"]+'"></b></span><span class="v" data-h="'+x.h["Descreimiento"]+'" data-c="'+x.t["Descreimiento"]+'">0%</span></div></div>').join("");
+function cuenta(e,de,a,ms){ if(reduce){e.textContent=ES(a,0)+"%";return;} const t0=performance.now(); const iv=setInterval(()=>{const p=Math.min(1,(performance.now()-t0)/ms), v=de+(a-de)*(p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2); e.textContent=ES(v,0)+"%"; if(p>=1)clearInterval(iv);},30); timers.push(iv); }
+/* carril de puestos */
+const eje=document.getElementById("eje"), N=10;
+for(let k=1;k<=N;k++){const p=document.createElement("div");p.className="p";p.style.top=((k-.5)/N*100)+"%";p.innerHTML="<span>"+k+".º</span>";eje.appendChild(p);}
+const sube=D.sube.filter(s=>s.us<s.ag).slice(0,2), resalta=sube.map(s=>s.actor);
+const fichas=(D.sube_todos||sube).map(s=>{const i=resalta.indexOf(s.actor); return {nm:s.corto||s.actor.split(" ").slice(-1)[0],a:s.ag,b:s.us,c:i>=0?"f"+(i+1):"fo"};}).map(f=>{const d=document.createElement("div");d.className="ficha "+f.c;d.innerHTML='<span class="dot">'+f.a+'</span><span class="nm">'+f.nm+'</span>';eje.appendChild(d);f.el=d;return f;});
+function fichasA(pos){fichas.forEach(f=>{const k=pos==="a"?f.a:f.b; const dt=f.el.querySelector(".dot"); if(pos==="a") dt.textContent=k; else later(()=>dt.textContent=k,1000); f.el.style.top=((k-.5)/N*100)+"%"; f.el.style.left=pos==="a"?"0%":"54%";});}
+
+/* ---------- animaciones de cada pantalla ---------- */
+function barrasDe(c,sel,ms){ c.querySelectorAll(sel).forEach((b,k)=>{ b.style.transition="none"; b.style.width="0"; void b.offsetWidth; b.style.transition=""; later(()=>b.style.width=Math.max(b.dataset.w,.6)+"%",ms+k*90); }); }
+function anim(c){
+  const k=c.dataset.anim;
+  if(k==="barras"){ barrasDe(c,".t b",900); c.querySelectorAll(".cnt").forEach(e=>{const to=+e.dataset.to;let v=1;e.textContent=reduce?to:1;if(reduce)return;const iv=setInterval(()=>{v++;e.textContent=v;if(v>=to)clearInterval(iv);},140);timers.push(iv);}); }
+  if(k==="niveles") barrasDe(c,".fila .t b",800);
+  if(k==="pares") barrasDe(c,".par .t b",900);
+  if(k==="genero") barrasDe(c,".genero .t b",800);
+  if(k==="actor") barrasDe(c,".puestos5 .t b",800);
+  if(k==="cambio"){ c.querySelectorAll(".dec").forEach(e=>{const to=+e.dataset.to; if(reduce){e.textContent=ES(to,1);return;} let v=1; e.textContent=ES(1,1); const iv=setInterval(()=>{v=Math.min(to,v+.1);e.textContent=ES(v,1);if(v>=to)clearInterval(iv);},45);timers.push(iv);}); }
+  if(k==="grilla"){ const cs=[...c.querySelectorAll(".grilla .c")]; cs.forEach(x=>x.classList.remove("v")); cs.forEach(x=>later(()=>x.classList.add("v"),800+(+x.dataset.i)*380)); }
+  if(k==="emo"){ const bs=[...c.querySelectorAll(".emos .t b")], vs=[...c.querySelectorAll(".emos .v")], m0=c.querySelector(".modo .m0"), m1=c.querySelector(".modo .m1");
+    m0.classList.add("on"); m1.classList.remove("on"); bs.forEach(b=>{b.style.transition="none";b.style.width="0";void b.offsetWidth;b.style.transition="";}); vs.forEach(v=>v.textContent="0%");
+    later(()=>{ bs.forEach(b=>b.style.width=b.dataset.h+"%"); vs.forEach(v=>cuenta(v,0,+v.dataset.h,1300)); },900);
+    later(()=>{ m0.classList.remove("on"); m1.classList.add("on"); bs.forEach(b=>b.style.width=b.dataset.c+"%"); vs.forEach(v=>cuenta(v,+v.dataset.h,+v.dataset.c,1400)); },4300); }
+  if(k==="aemo") c.querySelectorAll(".pila i").forEach((b,j)=>{ b.style.transition="none"; b.style.width="0"; void b.offsetWidth; b.style.transition=""; later(()=>b.style.width=b.dataset.w+"%",800+j*120); });
+  if(k==="puestos"){ fichas.forEach(f=>f.el.style.transition="none"); fichasA("a"); void eje.offsetWidth; fichas.forEach(f=>f.el.style.transition=""); later(()=>fichasA("b"),1600); }
+  if(k==="cifra"){ c.querySelectorAll(".dec").forEach(e=>{const to=+e.dataset.to, d=+(e.dataset.dec||0); if(reduce){e.textContent=ES(to,d);return;} let v=0; const st=Math.max(to/24,d?0.05:1); const iv=setInterval(()=>{v=Math.min(to,v+st);e.textContent=ES(d?v:Math.round(v),d);if(v>=to)clearInterval(iv);},40);timers.push(iv);}); }
+}
+
+/* ---------- motor de historias ---------- */
+let cards=principal, modo="principal", cur=-1, t0=0, dur=6000, paused=false, pauseAt=0, raf=0, hasta=Infinity;
+function armarBarras(){ prog.innerHTML=""; cards.forEach(()=>{const i=document.createElement("i");i.appendChild(document.createElement("b"));prog.appendChild(i);}); }
+function bars(){ return [...prog.querySelectorAll("b")]; }
+function limpiar(){ timers.splice(0).forEach(t=>{clearTimeout(t);clearInterval(t);}); }
+let previa=null, salT=0;
+function show(i){
+  if(i<0)i=0;
+  if(i>=cards.length||i>hasta){ end(); return; }
+  limpiar(); fin.classList.remove("on");
+  const c=cards[i], atras=i<cur, desliza=!reduce&&previa&&previa!==c&&previa.isConnected;
+  clearTimeout(salT);
+  [...principal,...actorBox.querySelectorAll(".card")].forEach(x=>{ if(x!==c&&!(desliza&&x===previa)) x.classList.remove("on","sale","atras","va","desde-izq"); });
+  if(desliza){ previa.classList.remove("on","desde-izq"); previa.classList.add("va","sale"); previa.classList.toggle("atras",atras); const p=previa; salT=setTimeout(()=>p.classList.remove("va","sale","atras"),700); }
+  c.classList.remove("on","sale","atras","va","desde-izq");
+  c.style.transform=desliza?(atras?"translateX(-100%)":"translateX(100%)"):"none"; void c.offsetWidth;
+  if(desliza) c.classList.add("va"); c.classList.toggle("desde-izq",atras); c.style.transform=""; c.classList.add("on");
+  previa=c;
+  stage.classList.toggle("claro",/bg-(claro|naranja|salmon)/.test(c.className));
+  bars().forEach((b,j)=>b.style.width=j<i?"100%":"0%");
+  cur=i; dur=+c.dataset.dur||6000; t0=performance.now(); paused=false; stage.classList.remove("paused");
+  anim(c); tick();
+}
+function tick(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(function f(now){ if(paused) return; const p=Math.min(1,(now-t0)/dur); const b=bars()[cur]; if(b) b.style.width=(p*100)+"%"; if(p>=1){ show(cur+1); return; } raf=requestAnimationFrame(f); }); }
+function end(){
+  cancelAnimationFrame(raf); limpiar(); bars().forEach(b=>b.style.width="100%");
+  if(GRABAR){ window.__fin=true; return; }
+  fin.innerHTML = modo==="principal"
+    ? '<button type="button" data-a="otra">Ver de nuevo</button><button type="button" class="ac" data-a="elegir">Elegí un actor</button><button type="button" class="sec" data-a="compartir">Compartir</button>'
+    : '<button type="button" class="ac" data-a="elegir">Elegir otro actor</button><button type="button" data-a="resumen">Ver el resumen del año</button><button type="button" class="sec" data-a="compartir">Compartir</button>';
+  fin.classList.add("on");
+}
+function jugar(lista,m){ cards=lista; modo=m; cur=-1; previa=null; armarBarras(); show(0); }
+function pause(){ if(paused||fin.classList.contains("on"))return; paused=true; pauseAt=performance.now(); stage.classList.add("paused"); }
+function resume(){ if(!paused)return; paused=false; t0+=performance.now()-pauseAt; stage.classList.remove("paused"); tick(); }
+
+fin.addEventListener("click",async e=>{ const a=(e.target.closest("button")||{}).dataset; if(!a||!a.a) return;
+  if(a.a==="otra"||a.a==="resumen"){ actorBox.innerHTML=""; jugar(principal,"principal"); }
+  if(a.a==="elegir") abrirElige();
+  if(a.a==="compartir"){ const d={title:document.title,text:"Córdoba en redes 2026 · Sicchar",url:location.href}; try{ if(navigator.share) await navigator.share(d); else { await navigator.clipboard.writeText(location.href); e.target.textContent="Enlace copiado"; } }catch(err){} }
+});
+
+/* ---------- elegí un actor ---------- */
+const elige=document.getElementById("elige");
+document.getElementById("grupos").innerHTML=["Nacional","Provincial","Ciudad"].map(nv=>'<div class="grupo"><div class="nt">'+NIV[nv]+'</div><div class="bs">'+
+  D.actores.filter(a=>a.nivel===nv).map(a=>'<button type="button" data-actor="'+a.actor+'">'+a.actor+'</button>').join("")+'</div></div>').join("");
+function abrirElige(){ pause(); cancelAnimationFrame(raf); limpiar(); fin.classList.remove("on"); elige.classList.add("on"); elige.scrollTop=0; }
+document.querySelectorAll("[data-elegir]").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();abrirElige();}));
+["pointerdown","pointerup"].forEach(ev=>document.querySelectorAll("[data-elegir]").forEach(b=>b.addEventListener(ev,e=>e.stopPropagation())));
+document.getElementById("cerrarElige").addEventListener("click",()=>{ elige.classList.remove("on"); if(modo==="principal"&&cur>=0){ show(cur); } else { jugar(principal,"principal"); } });
+document.getElementById("grupos").addEventListener("click",e=>{ const b=e.target.closest("button[data-actor]"); if(!b) return; const a=D.actores.find(x=>x.actor===b.dataset.actor); elige.classList.remove("on"); jugar(armarActor(a),"actor"); });
+
+const ORD=n=>n+".º";
+function armarActor(a){
+  const fondos={Nacional:"bg-violeta",Provincial:"bg-naranja",Ciudad:"bg-salmon"};
+  const ape=a.corto;
+  const mejor=MED.slice().sort((x,y)=>a[x[0]][0]-a[y[0]][0]||a[y[0]][1]-a[x[0]][1])[0];
+  const todas1=MED.every(m=>a[m[0]][0]===1);
+  let h='';
+  h+='<section class="card bg-negro c-titular" data-dur="6000"><p class="kick" data-in style="--d:100">'+NIV[a.nivel]+'</p><p class="q" data-in style="--d:300">Así fue el año en la conversación digital de…</p><p class="r'+(a.actor.length>22?' m':'')+'" data-in style="--d:2000">'+a.actor+'</p><div class="marca" data-in style="--d:2300"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
+  h+='<section class="card '+fondos[a.nivel]+' c-actor" data-dur="9500" data-anim="actor"><p class="kick" data-in style="--d:100">'+a.actor+'</p><h2 class="h" data-in style="--d:250">Su puesto en cada medida</h2>'+
+     '<div class="puestos5" data-in style="--d:450">'+MED.map(m=>{const v=a[m[0]];return '<div class="r"><span class="pz">'+ORD(v[0])+'</span><div><div class="md"><span>'+m[1]+'</span><span>'+v[1]+'</span></div><div class="t"><b data-w="'+v[1]+'"></b></div></div></div>';}).join("")+'</div>'+
+     '<div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
+  const mv=a[mejor[0]];
+  const txtMejor = todas1 ? ape+' encabezó las cinco medidas de su nivel.'
+                 : (mv[0]===1 ? ape+' encabezó su nivel en '+mejor[1].toLowerCase()+'.' : ape+' tuvo su mejor puesto en '+mejor[1].toLowerCase()+', con un índice de '+mv[1]+'.');
+  h+='<section class="card bg-claro c-dato" data-dur="8000" data-anim="cifra"><p class="kick" data-in style="--d:100">'+(todas1?'Las cinco medidas':mejor[1])+'</p>'+
+     '<div class="mega" data-in style="--d:250'+(todas1?';font-size:24cqw':'')+'">'+(todas1?'5 de 5':ORD(mv[0]))+'</div><p class="line" data-in style="--d:450">'+txtMejor+'</p>'+
+     '<div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
+  const em=D.emo.con[a.actor];
+  if(em){ const EK=[["Simpatía","var(--naranja)"],["Descreimiento","var(--amarillo)"],["Tristeza","var(--agua)"],["Enojo","var(--violeta)"],["Asombro","var(--marron)"]];
+    const tot=EK.reduce((s,k)=>s+(em[k[0]]||0),0)||1, top=EK.slice().sort((x,y)=>em[y[0]]-em[x[0]])[0], pt=Math.round(100*em[top[0]]/tot);
+    h+='<section class="card bg-negro c-aemo" data-dur="8500" data-anim="aemo"><p class="kick" data-in style="--d:100">Emoción principal</p>'+
+       '<div class="palabra" data-in style="--d:250;color:'+top[1]+'">'+top[0]+'</div>'+
+       '<p class="line" data-in style="--d:450">En las reacciones a los posteos que nombran a '+ape+', la emoción más frecuente fue '+({"Simpatía":"la ","Tristeza":"la "}[top[0]]||"el ")+top[0].toLowerCase()+', con el '+pt+'%.</p>'+
+       '<div class="pila" data-in style="--d:600">'+EK.map(k=>'<i style="background:'+k[1]+'" data-w="'+(100*(em[k[0]]||0)/tot).toFixed(1)+'"></i>').join("")+'</div>'+
+       '<div class="lg" data-in style="--d:700">'+EK.map(k=>'<span><i style="background:'+k[1]+'"></i>'+k[0]+'</span>').join("")+'</div>'+
+       '<div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
+  }
+  if(a.cambio){ const up=a.cambio.mid>=1;
+    h+='<section class="card bg-negro c-dato" data-dur="8000" data-anim="cifra"><p class="kick" data-in style="--d:100">Cambio respecto de 2025</p>'+
+       '<div class="mega s" data-in style="--d:250;color:var(--naranja)"><span class="dec" data-to="'+a.cambio.mid+'" data-dec="1">0</span><small>veces</small></div>'+
+       '<p class="line" data-in style="--d:450">'+(up?'El debate sobre '+ape+' fue '+ES(a.cambio.mid,1)+' veces el de 2025.':'El debate sobre '+ape+' cayó a '+ES(a.cambio.mid,1)+' veces el de 2025.')+'</p>'+
+       '<div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
+  }
+  actorBox.innerHTML=h;
+  return [...actorBox.querySelectorAll(".card")];
+}
+
+/* ---------- toques, teclas y visibilidad ---------- */
+let downAt=0, holdT=0;
+["tapL","tapR"].forEach(id=>{const el=document.getElementById(id); if(!el) return;
+  el.addEventListener("pointerdown",()=>{downAt=performance.now();holdT=setTimeout(pause,220);});
+  el.addEventListener("pointerup",()=>{clearTimeout(holdT); if(paused){resume();return;} if(performance.now()-downAt<220){ id==="tapL"?show(cur-1):show(cur+1);} });
+  el.addEventListener("pointerleave",()=>{clearTimeout(holdT); if(paused)resume();});
+});
+document.addEventListener("keydown",e=>{ if(elige.classList.contains("on"))return; if(e.key==="ArrowRight")show(cur+1); else if(e.key==="ArrowLeft")show(cur-1); else if(e.key===" "){e.preventDefault(); paused?resume():pause();} });
+document.addEventListener("visibilitychange",()=>{ if(GRABAR)return; document.hidden?pause():resume(); });
+
+/* modo grabación: ?grabar=N&hasta=M reproduce de N a M sin barras ni controles; ?actor=Nombre arranca en el año de ese actor */
+if(GRABAR){ prog.style.display="none"; ["tapL","tapR"].forEach(id=>document.getElementById(id).remove()); document.querySelectorAll("[data-elegir]").forEach(b=>b.style.visibility="hidden"); if(q.has("hasta")) hasta=+q.get("hasta"); }
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>{
+  window.__inicio=Date.now();
+  if(q.has("actor")){ const a=D.actores.find(x=>x.actor===q.get("actor")); if(a){ jugar(armarActor(a),"actor"); return; } }
+  armarBarras(); show(GRABAR?(+q.get("grabar")||0):0);
+});
+window.__n=principal.length;
+})();
+</script>
+</body>
+</html>
