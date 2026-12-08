@@ -9,13 +9,13 @@
 <meta property="og:title" content="Córdoba en redes 2026 · Sicchar">
 <meta property="og:description" content="Así se habló de política en las redes. Los actores políticos en la conversación digital de Córdoba, de enero a noviembre de 2026.">
 <meta property="og:image" content="https://enredes-sicchar.github.io/2026/portada.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_AR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Córdoba en redes 2026 · Sicchar">
 <meta name="twitter:description" content="Así se habló de política en las redes. Los actores políticos en la conversación digital de Córdoba en 2026.">
 <meta name="twitter:image" content="https://enredes-sicchar.github.io/2026/portada.png">
-
 <meta name="description" content="Sicchar · Los actores políticos en la conversación digital de Córdoba, enero a noviembre de 2026.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@500;600;700;800;900&display=swap">
@@ -195,9 +195,6 @@ button{font-family:inherit}
 
 /* emociones con y sin virales */
 .c-emo .h{font-size:10cqw;margin-top:5cqw}
-.c-emo .modo{display:inline-flex;margin-top:6cqw;border-radius:99px;background:rgba(255,255,255,.14);padding:1cqw;align-self:flex-start}
-.c-emo .modo span{font-size:3.1cqw;font-weight:800;white-space:nowrap;padding:1.8cqw 3cqw;border-radius:99px;opacity:.7;transition:background .4s,color .4s,opacity .4s}
-.c-emo .modo span.on{background:#fff;color:var(--violeta);opacity:1}
 .emos{margin-top:auto;display:grid;gap:5cqw;margin-bottom:4cqw}
 .emos .e .n{font-size:4.4cqw;font-weight:800;margin-bottom:1.8cqw}
 .emos .e .r{display:grid;grid-template-columns:1fr 12cqw;gap:2cqw;align-items:center;margin-bottom:1.4cqw}
@@ -243,12 +240,59 @@ button{font-family:inherit}
   [data-in],.c-portada .anio span,.franja i{animation:none!important;opacity:1!important;transform:none!important}
   .barra .t b,.ficha,.nivel .fila .t b,.par .t b,.genero .t b,.puestos5 .t b,.grilla .c{transition:none!important}
 }
+
+/* v3 */
+.stage{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.c-niv[data-med] .h{font-size:9cqw;margin-top:4cqw}
+.c-niv[data-med] .line{font-size:3.9cqw;margin-top:3cqw}
+.c-niv[data-med] .niveles{gap:2.6cqw;padding-top:3cqw;margin-bottom:5cqw}
+.c-niv[data-med] .nivel .nt{margin-bottom:1.3cqw}
+.c-niv[data-med] .nivel .fila{margin-bottom:1.1cqw}
+.nota-niv{font-size:4cqw;font-weight:600;opacity:.75;margin-top:5cqw}
+.nivel+.nivel{border-top:1px solid rgba(29,29,30,.22);padding-top:2.4cqw}
+.bg-violeta .nivel+.nivel,.bg-negro .nivel+.nivel{border-top-color:rgba(255,255,255,.28)}
+.c-opo .fila.ref{opacity:.5}
+.c-emo .estado{margin-top:6cqw;font-size:3.4cqw;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.85;transition:opacity .35s}
+.c-emo .estado.cambia{opacity:0}
+.tap{display:none}
+.pp{position:absolute;top:6.2cqw;right:3.4cqw;z-index:22;width:9cqw;height:9cqw;min-width:34px;min-height:34px;border-radius:50%;border:0;padding:0;
+  background:rgba(255,255,255,.18);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.pp svg{width:45%;height:45%;display:block}
+.pp .i-play{display:none} .stage.paused .pp .i-play{display:block} .stage.paused .pp .i-pause{display:none}
+.stage.claro .pp{background:rgba(29,29,30,.12);color:var(--negro)}
+.pp:focus-visible{outline:2px solid var(--naranja);outline-offset:2px}
+.pausa-msg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:21;font-size:3.4cqw;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(13,13,14,.72);color:#fff;border-radius:99px;padding:2.4cqw 5cqw;opacity:0;pointer-events:none;transition:opacity .25s}
+.stage.paused .pausa-msg{opacity:1}
+
+/* v4 */
+.r3{margin-top:7cqw;display:grid;gap:3.4cqw}
+.r3 .l b{display:block;font-size:10cqw;font-weight:900;letter-spacing:-.03em;line-height:.98;color:var(--naranja)}
+.r3 .l span{display:block;font-size:4.4cqw;font-weight:700;opacity:.8;margin-top:1.2cqw}
+.r3 .l[data-in]{transform:translateY(5cqw)}
+.nota-emp{font-size:3.4cqw;font-weight:700;opacity:.7;margin:-3cqw 0 5cqw}
+.grilla .c.emp{padding:0;overflow:hidden;justify-content:stretch;align-items:stretch}
+.grilla .c.emp span{flex:1;display:flex;align-items:center;justify-content:center;font-size:2.7cqw;line-height:1}
+.c-dos .h{font-size:9.5cqw;margin-top:5cqw}
+.dos{margin-top:auto;margin-bottom:7cqw;display:grid;grid-template-columns:1fr 1fr;gap:5cqw}
+.dos .col{border-top:2px solid rgba(255,255,255,.5);padding-top:3cqw}
+.dos .nm{font-size:6cqw;font-weight:900;line-height:1.02;letter-spacing:-.02em;margin-bottom:3.5cqw;color:var(--amarillo)}
+.dos .it{font-size:4cqw;font-weight:600;line-height:1.25;margin-bottom:3cqw}
+.dos .it b{display:block;font-size:7cqw;font-weight:900;letter-spacing:-.02em;line-height:1}
+.c-massa .fila .v,.c-desc .fila .v{width:auto}
+.c-massa .nivel .fila{grid-template-columns:34cqw 1fr 10cqw}
+.c-desc .nivel .fila{grid-template-columns:34cqw 1fr 10cqw}
+.nivel .fila.dest .t b{background:var(--naranja)}
+.bg-claro .nivel .fila .t b{background:rgba(29,29,30,.55)}
+.bg-claro .nivel .fila.dest .t b{background:var(--naranja)}
+.bg-salmon .nivel .fila.dest .t b{background:var(--negro)}
 </style>
 </head>
 <body>
 <div class="stage" id="stage" aria-roledescription="historias">
   <div class="prog" id="prog"></div>
-  <div class="pausa">PAUSA</div>
+  <button class="pp" id="pp" type="button" aria-label="Pausar" aria-pressed="false"><svg class="i-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><svg class="i-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg></button>
+  <div class="pausa-msg" aria-hidden="true">En pausa · tocá para seguir</div>
 
   <div id="principal">
   <!-- portada -->
@@ -262,73 +306,44 @@ button{font-family:inherit}
     <div class="marca" data-in style="--d:1800"><span>Sicchar · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
-  <!-- agenda de medios -->
-  <section class="card bg-negro c-titular" data-dur="6500">
+  <!-- PANORAMA · los más presentes en los medios -->
+  <section class="card bg-negro c-titular" data-dur="7500">
     <p class="kick" data-in style="--d:100">Agenda de medios</p>
-    <p class="q" data-in style="--d:300">En los posteos de los medios, los más presentes del año fueron…</p>
-    <p class="r m" data-in style="--d:2300">Milei, Llaryora y Quinteros</p>
-    <div class="marca" data-in style="--d:2600"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+    <p class="q" data-in style="--d:300">Los más presentes en los posteos de los medios fueron…</p>
+    <div class="r3">
+      <p class="l" data-in style="--d:2300"><b>Javier Milei</b><span>entre los actores nacionales</span></p>
+      <p class="l" data-in style="--d:3000"><b>Martín Llaryora</b><span>entre los provinciales</span></p>
+      <p class="l" data-in style="--d:3700"><b>Juan Pablo Quinteros</b><span>entre los de la ciudad</span></p>
+    </div>
+    <div class="marca" data-in style="--d:4000"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
   <section class="card bg-salmon c-niv" data-dur="9000" data-anim="niveles" data-med="ag">
     <p class="kick" data-in style="--d:100">Agenda de medios</p>
-    <h2 class="h" data-in style="--d:250">Cada uno encabezó su nivel</h2>
-    <p class="line" data-in style="--d:400">Bullrich fue segunda entre los nacionales, con un índice de 9.</p>
+    <h2 class="h" data-in style="--d:250">Cada uno encabezó su grupo</h2>
+    <p class="line" data-in style="--d:400">Bullrich fue segunda entre los actores nacionales analizados y Juez, segundo entre los provinciales.</p>
     <div class="niveles" data-in style="--d:550"></div>
     <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
-  <!-- debate -->
+  <!-- PANORAMA · mes a mes -->
   <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Debate</p>
-    <p class="q" data-in style="--d:300">Pero estar en la agenda no es lo mismo que generar debate. Después de Milei, la más debatida entre los nacionales fue…</p>
-    <p class="r m" data-in style="--d:2400">Cristina Fernández de Kirchner</p>
+    <p class="kick" data-in style="--d:100">Agenda de los usuarios · mes a mes</p>
+    <p class="q" data-in style="--d:300">Mes a mes, los más nombrados por los usuarios entre los actores nacionales y provinciales fueron siempre los mismos…</p>
+    <p class="r" data-in style="--d:2400;font-size:10.5cqw">Milei y Llaryora, de enero a noviembre</p>
     <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
-  <section class="card bg-violeta c-niv" data-dur="9000" data-anim="niveles" data-med="deb">
-    <p class="kick" data-in style="--d:100">Debate</p>
-    <h2 class="h" data-in style="--d:250">Passerini, 60 en la ciudad</h2>
-    <p class="line" data-in style="--d:400">En la ciudad, Passerini reunió más de la mitad del debate de Quinteros.</p>
-    <div class="niveles" data-in style="--d:550"></div>
-    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  <section class="card bg-claro c-niv" data-dur="9500" data-anim="grilla">
+    <p class="kick" data-in style="--d:100">Agenda de los usuarios · mes a mes</p>
+    <h2 class="h" data-in style="--d:250">Quién encabezó cada mes</h2>
+    <div class="grilla" id="v_grilla" data-in style="--d:450"></div>
+    <p class="nota-emp" data-in style="--d:600">Dos nombres en un mismo mes indican empate</p>
+    <div class="marca" data-in style="--d:700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
-  <!-- difusión -->
+  <!-- ACTORES NACIONALES · Macri -->
   <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Difusión · Ciudad de Córdoba</p>
-    <p class="q" data-in style="--d:300">Y en la ciudad, el actor cuyos posteos más se compartieron fue…</p>
-    <p class="r" data-in style="--d:2300">Juan Pablo Quinteros</p>
-    <div class="marca" data-in style="--d:2600"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
-  </section>
-  <section class="card bg-naranja c-dato" data-dur="9000" data-anim="barras">
-    <p class="kick" data-in style="--d:100">Difusión · Ciudad de Córdoba</p>
-    <div class="mega" data-in style="--d:250"><span class="cnt" data-to="6">1</span><small>veces</small></div>
-    <p class="line" data-in style="--d:500">Los posteos sobre Quinteros se compartieron seis veces más que los de Passerini.</p>
-    <div class="barras" data-in style="--d:700">
-      <div class="barra"><div class="n"><span>Juan Pablo Quinteros</span><span>100</span></div><div class="t"><b data-w="100"></b></div></div>
-      <div class="barra"><div class="n"><span>Daniel Passerini</span><span>16</span></div><div class="t"><b data-w="16"></b></div></div>
-    </div>
-    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
-  </section>
-
-  <!-- adhesión -->
-  <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Adhesión</p>
-    <p class="q" data-in style="--d:300">En los me gusta, después de Milei, la que más reunió entre los nacionales fue…</p>
-    <p class="r" data-in style="--d:2400">Patricia Bullrich</p>
-    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
-  </section>
-  <section class="card bg-claro c-niv" data-dur="9000" data-anim="niveles" data-med="adh">
-    <p class="kick" data-in style="--d:100">Adhesión</p>
-    <h2 class="h" data-in style="--d:250">Quinteros, cinco veces Passerini</h2>
-    <p class="line" data-in style="--d:400">Entre los provinciales, Juez y De Loredo quedaron con el mismo índice.</p>
-    <div class="niveles" data-in style="--d:550"></div>
-    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
-  </section>
-
-  <!-- más hablado que publicado -->
-  <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Más hablado que publicado</p>
-    <p class="q" data-in style="--d:300">Los usuarios también eligieron de quién hablar. Entre los nacionales, el que más subió respecto de su lugar en los medios fue…</p>
+    <p class="kick" data-in style="--d:100">Actores nacionales · Agenda de los usuarios</p>
+    <p class="q" data-in style="--d:300">Entre los actores nacionales analizados, el que más subió de la agenda de los medios a la de los usuarios fue…</p>
     <p class="r" data-in style="--d:2500">Mauricio Macri</p>
     <div class="marca" data-in style="--d:2800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
@@ -339,68 +354,88 @@ button{font-family:inherit}
       <div class="col a">En los medios</div><div class="col b">Entre los usuarios</div>
       <div class="eje" id="eje"></div>
     </div>
-    <p class="line" data-in style="--d:600">Los usuarios nombraron a Macri y a Massa mucho más de lo que los publicaron los medios.</p>
+    <p class="line" data-in style="--d:600">Entre los actores nacionales analizados, los usuarios nombraron a Macri y a Massa más de lo que los publicaron los medios.</p>
     <div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
-  <!-- mes a mes -->
+  <!-- ACTORES NACIONALES · adhesión -->
   <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Mes a mes</p>
-    <p class="q" data-in style="--d:300">Si se mira mes a mes, en la ciudad el más nombrado por los usuarios casi todo el año fue…</p>
-    <p class="r" data-in style="--d:2400">Daniel Passerini</p>
+    <p class="kick" data-in style="--d:100">Actores nacionales · Adhesión</p>
+    <p class="q" data-in style="--d:300">Después de Milei, la que más adhesión generó entre los actores nacionales analizados fue…</p>
+    <p class="r" data-in style="--d:2400">Patricia Bullrich</p>
     <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
-  <section class="card bg-claro c-niv" data-dur="9500" data-anim="grilla">
-    <p class="kick" data-in style="--d:100">Mes a mes</p>
-    <h2 class="h" data-in style="--d:250">Milei y Llaryora, los once meses</h2>
-    <div class="grilla" id="v_grilla" data-in style="--d:450"></div>
-    <div class="marca" data-in style="--d:700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  <section class="card bg-salmon c-niv" data-dur="8500" data-anim="niveles" data-med="adh" data-niv="Nacional">
+    <p class="kick" data-in style="--d:100">Adhesión · Actores nacionales</p>
+    <h2 class="h" data-in style="--d:250">Bullrich, segunda en adhesión</h2>
+    <p class="line" data-in style="--d:400">Entre los actores nacionales analizados, Bullrich superó a Cristina Fernández de Kirchner en los me gusta a los posteos que los nombran.</p>
+    <div class="niveles" data-in style="--d:550"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
-  <!-- mujeres y varones -->
+  <!-- ACTORES NACIONALES · Massa frente a 2025 -->
   <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Mujeres y varones</p>
-    <p class="q" data-in style="--d:300">Pero no todos nombraron a los mismos. En la ciudad, las mujeres eligieron a Quinteros. Los varones, en cambio, a…</p>
-    <p class="r" data-in style="--d:2500">Daniel Passerini</p>
-    <div class="marca" data-in style="--d:2800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+    <p class="kick" data-in style="--d:100">Actores nacionales · Frente a 2025</p>
+    <p class="q" data-in style="--d:300">Frente a 2025, el único actor nacional que no perdió lugar en la agenda de los medios fue…</p>
+    <p class="r" data-in style="--d:2400">Sergio Massa</p>
+    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
-  <section class="card bg-claro c-niv" data-dur="9000" data-anim="genero">
-    <p class="kick" data-in style="--d:100">Mujeres y varones</p>
-    <h2 class="h" data-in style="--d:250">La ciudad, dividida</h2>
-    <div class="genero" id="v_genero" data-in style="--d:450"></div>
-    <div class="leyenda" data-in style="--d:600"><span><i style="background:var(--amarillo);box-shadow:inset 0 0 0 1px rgba(29,29,30,.3)"></i>Mujeres</span><span><i style="background:var(--violeta)"></i>Varones</span></div>
-    <div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  <section class="card bg-claro c-niv c-massa" data-dur="9500" data-anim="niveles">
+    <p class="kick" data-in style="--d:100">Agenda de medios · Frente a 2025</p>
+    <h2 class="h" data-in style="--d:250">Todos los demás cayeron</h2>
+    <p class="line" data-in style="--d:400">Entre los actores nacionales analizados con datos de 2025, Massa mantuvo su lugar en la agenda de los medios y el resto perdió presencia.</p>
+    <div class="niveles" id="v_massa" data-in style="--d:550"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
-  <!-- emociones -->
+  <!-- ACTORES PROVINCIALES · Juez -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Actores provinciales · Oposición</p>
+    <p class="q" data-in style="--d:300">Entre los actores provinciales opositores, el más presente en los medios y el que más debate generó fue…</p>
+    <p class="r" data-in style="--d:2400">Luis Juez</p>
+    <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-naranja c-niv c-opo" data-dur="9500" data-anim="niveles">
+    <p class="kick" data-in style="--d:100">Actores provinciales · Oposición</p>
+    <h2 class="h" data-in style="--d:250">Juez, al frente de la oposición</h2>
+    <p class="line" data-in style="--d:400">Entre los actores provinciales analizados fue segundo detrás de Llaryora en las cinco medidas y en adhesión empató con De Loredo. Frente a 2025, el debate sobre Juez creció 1,6 veces y el de Bornoroni, 1,4.</p>
+    <div class="niveles" id="v_opo" data-in style="--d:550"></div>
+    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- ACTORES DE LA CIUDAD · Passerini y Quinteros -->
+  <section class="card bg-negro c-titular" data-dur="6500">
+    <p class="kick" data-in style="--d:100">Actores de la ciudad</p>
+    <p class="q" data-in style="--d:300">Entre los actores de la ciudad, los medios publicaron más sobre Quinteros, pero los usuarios nombraron más a…</p>
+    <p class="r" data-in style="--d:2600">Daniel Passerini</p>
+    <div class="marca" data-in style="--d:2900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+  <section class="card bg-violeta c-dos" data-dur="9500">
+    <p class="kick" data-in style="--d:100">Actores de la ciudad</p>
+    <h2 class="h" data-in style="--d:250">Dos protagonistas entre los actores de la ciudad</h2>
+    <div class="dos">
+      <div class="col" data-in style="--d:600"><p class="nm">Daniel Passerini</p>
+        <p class="it"><b>1.º</b> en la agenda de los usuarios casi todo el año</p>
+        <p class="it"><b>1.º</b> entre los varones</p></div>
+      <div class="col" data-in style="--d:1200"><p class="nm">Juan Pablo Quinteros</p>
+        <p class="it"><b>1.º</b> en la agenda de los medios</p>
+        <p class="it"><b>6 veces</b> la difusión de Passerini, el más compartido</p></div>
+    </div>
+    <div class="marca" data-in style="--d:1500"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
+  </section>
+
+  <!-- EMOCIONES -->
   <section class="card bg-negro c-titular" data-dur="6500">
     <p class="kick" data-in style="--d:100">Emociones</p>
     <p class="q" data-in style="--d:300">Más allá de quién los nombró, la emoción que más despertaron los actores políticos fue…</p>
     <p class="r" data-in style="--d:2400;font-size:11.5cqw">El descreimiento</p>
     <div class="marca" data-in style="--d:2700"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
-  <section class="card bg-violeta c-emo" data-dur="11000" data-anim="emo">
-    <p class="kick" data-in style="--d:100">Emociones</p>
-    <h2 class="h" data-in style="--d:250">La simpatía se duplicó</h2>
-    <div class="modo" data-in style="--d:450"><span class="m0 on">En la reacción habitual</span><span class="m1">Con todos los posteos</span></div>
-    <div class="emos" id="v_emo" data-in style="--d:550"></div>
-    <div class="leyenda" data-in style="--d:650"><span><i style="background:var(--naranja)"></i>Simpatía</span><span><i style="background:var(--amarillo)"></i>Descreimiento</span></div>
-    <p class="line" data-in style="--d:750" id="emo_line">Al sumar los posteos virales, Quinteros fue el único actor en el que la simpatía superó al descreimiento.</p>
-    <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
-  </section>
-
-  <!-- cambio respecto de 2025 -->
-  <section class="card bg-negro c-titular" data-dur="6500">
-    <p class="kick" data-in style="--d:100">Cambio respecto de 2025</p>
-    <p class="q" data-in style="--d:300">Por último, frente a 2025, el actor cuyo debate más creció fue…</p>
-    <p class="r" data-in style="--d:2300">Juan Pablo Quinteros</p>
-    <div class="marca" data-in style="--d:2600"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
-  </section>
-  <section class="card bg-naranja c-dato" data-dur="9000" data-anim="cambio">
-    <p class="kick" data-in style="--d:100">Cambio respecto de 2025</p>
-    <div class="mega s" data-in style="--d:250"><span class="dec" data-to="3.6">1,0</span><small>veces</small></div>
-    <p class="line" data-in style="--d:450">El debate sobre Quinteros fue tres veces y media el de 2025.</p>
-    <div class="chips" id="v_chips" data-in style="--d:650"></div>
+  <section class="card bg-claro c-niv c-desc" data-dur="9500" data-anim="niveles">
+    <p class="kick" data-in style="--d:100">Emociones · Descreimiento</p>
+    <h2 class="h" data-in style="--d:250">Cristina, la que más descreimiento despertó</h2>
+    <p class="line" data-in style="--d:400">Casi ocho de cada diez reacciones con emoción a los posteos que la nombran fueron de descreimiento.</p>
+    <div class="niveles" id="v_desc" data-in style="--d:550"></div>
     <div class="marca" data-in style="--d:900"><span>Córdoba en redes · 2026</span><i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i></div>
   </section>
 
@@ -417,6 +452,7 @@ button{font-family:inherit}
 
   <div class="tap izq" id="tapL" aria-label="Anterior"></div>
   <div class="tap der" id="tapR" aria-label="Siguiente"></div>
+  <div class="tap cen" id="tapC" aria-label="Pausar o seguir"></div>
   <div class="fin" id="fin"></div>
   <div class="elige" id="elige">
     <p class="kick">Elegí un actor</p>
@@ -426,7 +462,7 @@ button{font-family:inherit}
   </div>
 </div>
 
-<script id="datos" type="application/json">{"medidas": {"ag": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Patricia Bullrich", "idx": 9}, {"actor": "Cristina Fernández de Kirchner", "idx": 8}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 18}, {"actor": "Rodrigo de Loredo", "idx": 15}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 45}, {"actor": "Miguel Siciliano", "idx": 15}]}, "usu": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 21}, {"actor": "Mauricio Macri", "idx": 13}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 8}, {"actor": "Gabriel Bornoroni", "idx": 6}], "Ciudad": [{"actor": "Daniel Passerini", "idx": 100}, {"actor": "Juan Pablo Quinteros", "idx": 91}, {"actor": "Miguel Siciliano", "idx": 7}]}, "deb": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 14}, {"actor": "Axel Kicillof", "idx": 10}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 32}, {"actor": "Rodrigo de Loredo", "idx": 21}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 60}, {"actor": "Myriam Prunotto", "idx": 13}]}, "dif": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 8}, {"actor": "Karina Milei", "idx": 6}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 27}, {"actor": "Gabriel Bornoroni", "idx": 11}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 16}, {"actor": "Miguel Siciliano", "idx": 3}]}, "adh": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Patricia Bullrich", "idx": 11}, {"actor": "Cristina Fernández de Kirchner", "idx": 9}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 13}, {"actor": "Rodrigo de Loredo", "idx": 13}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 19}, {"actor": "Miguel Siciliano", "idx": 3}]}}, "sube": [{"nivel": "Nacional", "actor": "Mauricio Macri", "ag": 8, "us": 3}, {"nivel": "Nacional", "actor": "Sergio Massa", "ag": 9, "us": 4}, {"nivel": "Nacional", "actor": "Victoria Villarruel", "ag": 6, "us": 9}, {"nivel": "Nacional", "actor": "Patricia Bullrich", "ag": 2, "us": 6}, {"nivel": "Nacional", "actor": "Karina Milei", "ag": 4, "us": 8}], "sube_todos": [{"actor": "Javier Milei", "corto": "Milei", "ag": 1, "us": 1}, {"actor": "Patricia Bullrich", "corto": "Bullrich", "ag": 2, "us": 6}, {"actor": "Cristina Fernández de Kirchner", "corto": "Cristina F. de Kirchner", "ag": 3, "us": 2}, {"actor": "Karina Milei", "corto": "Karina Milei", "ag": 4, "us": 8}, {"actor": "Axel Kicillof", "corto": "Kicillof", "ag": 5, "us": 5}, {"actor": "Victoria Villarruel", "corto": "Villarruel", "ag": 6, "us": 9}, {"actor": "Juan Schiaretti", "corto": "Schiaretti", "ag": 7, "us": 7}, {"actor": "Mauricio Macri", "corto": "Macri", "ag": 8, "us": 3}, {"actor": "Sergio Massa", "corto": "Massa", "ag": 9, "us": 4}, {"actor": "Myriam Bregman", "corto": "Bregman", "ag": 10, "us": 10}], "meses": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre"], "lider": {"Nacional": [{"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}], "Provincial": [{"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Rodrigo de Loredo", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Gabriel Bornoroni", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Rodrigo de Loredo", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Gabriel Bornoroni", "empate": false}], "Ciudad": [{"a": "Quinteros", "b": "Passerini", "empate": false}, {"a": "Quinteros", "b": "Passerini", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}]}, "genero": {"Nacional": [{"actor": "Javier Milei", "m": 100, "v": 100}, {"actor": "Cristina Fernández de Kirchner", "m": 17, "v": 17}, {"actor": "Mauricio Macri", "m": 9, "v": 11}], "Provincial": [{"actor": "Martín Llaryora", "m": 100, "v": 100}, {"actor": "Luis Juez", "m": 10, "v": 9}, {"actor": "Gabriel Bornoroni", "m": 8, "v": 7}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "m": 100, "v": 98}, {"actor": "Daniel Passerini", "m": 76, "v": 100}, {"actor": "Miguel Siciliano", "m": 6, "v": 11}]}, "cambio": {"crece": [{"actor": "Juan Pablo Quinteros", "nivel": "Ciudad", "lo": 3.52, "hi": 3.62, "mid": 3.57, "lectura": "crece"}, {"actor": "Myriam Prunotto", "nivel": "Ciudad", "lo": 2.56, "hi": 3.29, "mid": 2.9, "lectura": "crece"}, {"actor": "Luis Juez", "nivel": "Provincial", "lo": 1.34, "hi": 1.97, "mid": 1.63, "lectura": "crece"}, {"actor": "Gabriel Bornoroni", "nivel": "Provincial", "lo": 1.32, "hi": 1.38, "mid": 1.35, "lectura": "crece"}], "cae": [{"actor": "Karina Milei", "nivel": "Nacional", "lo": 0.37, "hi": 0.42, "mid": 0.4, "lectura": "cae"}, {"actor": "Cristina Fernández de Kirchner", "nivel": "Nacional", "lo": 0.44, "hi": 0.5, "mid": 0.47, "lectura": "cae"}, {"actor": "Axel Kicillof", "nivel": "Nacional", "lo": 0.57, "hi": 0.65, "mid": 0.61, "lectura": "cae"}, {"actor": "Javier Milei", "nivel": "Nacional", "lo": 0.68, "hi": 0.72, "mid": 0.7, "lectura": "cae"}]}, "actores": [{"nivel": "Nacional", "actor": "Javier Milei", "corto": "Milei", "ag": [1, 100], "usu": [1, 100], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100], "cambio": {"mid": 0.7, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Patricia Bullrich", "corto": "Bullrich", "ag": [2, 9], "usu": [6, 3], "deb": [5, 5], "dif": [4, 6], "adh": [2, 11]}, {"nivel": "Nacional", "actor": "Cristina Fernández de Kirchner", "corto": "Cristina Fernández de Kirchner", "ag": [3, 8], "usu": [2, 21], "deb": [2, 14], "dif": [2, 8], "adh": [3, 9], "cambio": {"mid": 0.47, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Karina Milei", "corto": "Karina Milei", "ag": [4, 7], "usu": [8, 1], "deb": [4, 5], "dif": [3, 6], "adh": [4, 6], "cambio": {"mid": 0.4, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Axel Kicillof", "corto": "Kicillof", "ag": [5, 5], "usu": [5, 4], "deb": [3, 10], "dif": [5, 3], "adh": [6, 4], "cambio": {"mid": 0.61, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Victoria Villarruel", "corto": "Villarruel", "ag": [6, 4], "usu": [9, 1], "deb": [9, 2], "dif": [7, 2], "adh": [5, 5]}, {"nivel": "Nacional", "actor": "Juan Schiaretti", "corto": "Schiaretti", "ag": [7, 4], "usu": [7, 2], "deb": [8, 2], "dif": [6, 2], "adh": [8, 2]}, {"nivel": "Nacional", "actor": "Mauricio Macri", "corto": "Macri", "ag": [8, 4], "usu": [3, 13], "deb": [6, 5], "dif": [9, 1], "adh": [10, 2]}, {"nivel": "Nacional", "actor": "Sergio Massa", "corto": "Massa", "ag": [9, 2], "usu": [4, 5], "deb": [7, 3], "dif": [8, 1], "adh": [9, 2]}, {"nivel": "Nacional", "actor": "Myriam Bregman", "corto": "Bregman", "ag": [10, 1], "usu": [10, 1], "deb": [10, 1], "dif": [10, 1], "adh": [7, 2]}, {"nivel": "Provincial", "actor": "Martín Llaryora", "corto": "Llaryora", "ag": [1, 100], "usu": [1, 100], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100]}, {"nivel": "Provincial", "actor": "Luis Juez", "corto": "Juez", "ag": [2, 18], "usu": [2, 8], "deb": [2, 32], "dif": [2, 27], "adh": [2, 13], "cambio": {"mid": 1.63, "lectura": "crece"}}, {"nivel": "Provincial", "actor": "Rodrigo de Loredo", "corto": "De Loredo", "ag": [3, 15], "usu": [4, 4], "deb": [3, 21], "dif": [4, 10], "adh": [3, 13]}, {"nivel": "Provincial", "actor": "Gabriel Bornoroni", "corto": "Bornoroni", "ag": [4, 13], "usu": [3, 6], "deb": [4, 17], "dif": [3, 11], "adh": [4, 10], "cambio": {"mid": 1.35, "lectura": "crece"}}, {"nivel": "Ciudad", "actor": "Juan Pablo Quinteros", "corto": "Quinteros", "ag": [1, 100], "usu": [2, 91], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100], "cambio": {"mid": 3.57, "lectura": "crece"}}, {"nivel": "Ciudad", "actor": "Daniel Passerini", "corto": "Passerini", "ag": [2, 45], "usu": [1, 100], "deb": [2, 60], "dif": [2, 16], "adh": [2, 19]}, {"nivel": "Ciudad", "actor": "Miguel Siciliano", "corto": "Siciliano", "ag": [3, 15], "usu": [3, 7], "deb": [4, 10], "dif": [3, 3], "adh": [3, 3]}, {"nivel": "Ciudad", "actor": "Myriam Prunotto", "corto": "Prunotto", "ag": [4, 12], "usu": [4, 2], "deb": [3, 13], "dif": [4, 3], "adh": [4, 1], "cambio": {"mid": 2.9, "lectura": "crece"}}], "emo": {"sin": {"Javier Milei": {"Simpatía": 17.8, "Descreimiento": 57.8, "Tristeza": 1.7, "Enojo": 20.9, "Asombro": 1.9}, "Cristina Fernández de Kirchner": {"Simpatía": 17.6, "Descreimiento": 68.6, "Tristeza": 0.6, "Enojo": 11.9, "Asombro": 1.3}, "Victoria Villarruel": {"Simpatía": 32.4, "Descreimiento": 45.2, "Tristeza": 1.0, "Enojo": 18.6, "Asombro": 2.8}, "Patricia Bullrich": {"Simpatía": 23.0, "Descreimiento": 48.5, "Tristeza": 1.9, "Enojo": 24.6, "Asombro": 2.0}, "Mauricio Macri": {"Simpatía": 12.8, "Descreimiento": 67.4, "Tristeza": 0.7, "Enojo": 18.0, "Asombro": 1.0}, "Axel Kicillof": {"Simpatía": 15.0, "Descreimiento": 75.9, "Tristeza": 0.2, "Enojo": 8.2, "Asombro": 0.7}, "Juan Schiaretti": {"Simpatía": 10.4, "Descreimiento": 48.2, "Tristeza": 1.6, "Enojo": 38.5, "Asombro": 1.2}, "Karina Milei": {"Simpatía": 16.2, "Descreimiento": 51.9, "Tristeza": 2.0, "Enojo": 27.8, "Asombro": 2.2}, "Martín Llaryora": {"Simpatía": 18.0, "Descreimiento": 57.2, "Tristeza": 7.3, "Enojo": 15.6, "Asombro": 1.9}, "Rodrigo de Loredo": {"Simpatía": 16.9, "Descreimiento": 60.5, "Tristeza": 3.1, "Enojo": 17.5, "Asombro": 2.1}, "Gabriel Bornoroni": {"Simpatía": 10.0, "Descreimiento": 61.1, "Tristeza": 1.6, "Enojo": 25.0, "Asombro": 2.2}, "Luis Juez": {"Simpatía": 8.2, "Descreimiento": 64.2, "Tristeza": 1.3, "Enojo": 23.2, "Asombro": 3.1}, "Daniel Passerini": {"Simpatía": 35.8, "Descreimiento": 48.9, "Tristeza": 0.6, "Enojo": 12.7, "Asombro": 2.0}, "Miguel Siciliano": {"Simpatía": 14.5, "Descreimiento": 64.3, "Tristeza": 1.1, "Enojo": 17.7, "Asombro": 2.4}, "Juan Pablo Quinteros": {"Simpatía": 17.8, "Descreimiento": 31.4, "Tristeza": 18.9, "Enojo": 26.5, "Asombro": 5.4}}, "con": {"Javier Milei": {"Simpatía": 19.9, "Descreimiento": 59.3, "Tristeza": 1.6, "Enojo": 17.8, "Asombro": 1.3}, "Cristina Fernández de Kirchner": {"Simpatía": 14.7, "Descreimiento": 77.9, "Tristeza": 0.4, "Enojo": 6.2, "Asombro": 0.8}, "Victoria Villarruel": {"Simpatía": 29.3, "Descreimiento": 51.8, "Tristeza": 0.8, "Enojo": 16.5, "Asombro": 1.6}, "Patricia Bullrich": {"Simpatía": 28.6, "Descreimiento": 44.4, "Tristeza": 1.5, "Enojo": 24.1, "Asombro": 1.4}, "Mauricio Macri": {"Simpatía": 9.6, "Descreimiento": 70.6, "Tristeza": 0.6, "Enojo": 18.3, "Asombro": 0.9}, "Axel Kicillof": {"Simpatía": 14.7, "Descreimiento": 74.7, "Tristeza": 0.2, "Enojo": 9.8, "Asombro": 0.5}, "Juan Schiaretti": {"Simpatía": 7.2, "Descreimiento": 70.8, "Tristeza": 0.8, "Enojo": 20.0, "Asombro": 1.3}, "Karina Milei": {"Simpatía": 12.8, "Descreimiento": 58.2, "Tristeza": 1.1, "Enojo": 26.3, "Asombro": 1.6}, "Martín Llaryora": {"Simpatía": 38.5, "Descreimiento": 44.6, "Tristeza": 3.4, "Enojo": 12.1, "Asombro": 1.3}, "Rodrigo de Loredo": {"Simpatía": 10.6, "Descreimiento": 65.7, "Tristeza": 1.9, "Enojo": 19.8, "Asombro": 2.0}, "Gabriel Bornoroni": {"Simpatía": 6.1, "Descreimiento": 70.5, "Tristeza": 1.0, "Enojo": 20.9, "Asombro": 1.6}, "Luis Juez": {"Simpatía": 4.9, "Descreimiento": 68.6, "Tristeza": 0.9, "Enojo": 23.9, "Asombro": 1.7}, "Daniel Passerini": {"Simpatía": 33.0, "Descreimiento": 52.0, "Tristeza": 0.5, "Enojo": 11.9, "Asombro": 2.6}, "Miguel Siciliano": {"Simpatía": 22.1, "Descreimiento": 59.6, "Tristeza": 0.8, "Enojo": 15.7, "Asombro": 1.9}, "Juan Pablo Quinteros": {"Simpatía": 41.3, "Descreimiento": 19.9, "Tristeza": 15.2, "Enojo": 19.6, "Asombro": 4.0}}}}</script>
+<script id="datos" type="application/json">{"medidas": {"ag": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Patricia Bullrich", "idx": 9}, {"actor": "Cristina Fernández de Kirchner", "idx": 8}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 18}, {"actor": "Rodrigo de Loredo", "idx": 15}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 45}, {"actor": "Miguel Siciliano", "idx": 15}]}, "usu": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 21}, {"actor": "Mauricio Macri", "idx": 13}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 8}, {"actor": "Gabriel Bornoroni", "idx": 6}], "Ciudad": [{"actor": "Daniel Passerini", "idx": 100}, {"actor": "Juan Pablo Quinteros", "idx": 91}, {"actor": "Miguel Siciliano", "idx": 7}]}, "deb": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 14}, {"actor": "Axel Kicillof", "idx": 10}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 32}, {"actor": "Rodrigo de Loredo", "idx": 21}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 60}, {"actor": "Myriam Prunotto", "idx": 13}]}, "dif": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Cristina Fernández de Kirchner", "idx": 8}, {"actor": "Karina Milei", "idx": 6}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 27}, {"actor": "Gabriel Bornoroni", "idx": 11}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 16}, {"actor": "Miguel Siciliano", "idx": 3}]}, "adh": {"Nacional": [{"actor": "Javier Milei", "idx": 100}, {"actor": "Patricia Bullrich", "idx": 11}, {"actor": "Cristina Fernández de Kirchner", "idx": 9}], "Provincial": [{"actor": "Martín Llaryora", "idx": 100}, {"actor": "Luis Juez", "idx": 13}, {"actor": "Rodrigo de Loredo", "idx": 13}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "idx": 100}, {"actor": "Daniel Passerini", "idx": 19}, {"actor": "Miguel Siciliano", "idx": 3}]}}, "sube": [{"nivel": "Nacional", "actor": "Mauricio Macri", "ag": 8, "us": 3}, {"nivel": "Nacional", "actor": "Sergio Massa", "ag": 9, "us": 4}, {"nivel": "Nacional", "actor": "Victoria Villarruel", "ag": 6, "us": 9}, {"nivel": "Nacional", "actor": "Patricia Bullrich", "ag": 2, "us": 6}, {"nivel": "Nacional", "actor": "Karina Milei", "ag": 4, "us": 8}], "sube_todos": [{"actor": "Javier Milei", "corto": "Milei", "ag": 1, "us": 1}, {"actor": "Patricia Bullrich", "corto": "Bullrich", "ag": 2, "us": 6}, {"actor": "Cristina Fernández de Kirchner", "corto": "Cristina F. de Kirchner", "ag": 3, "us": 2}, {"actor": "Karina Milei", "corto": "Karina Milei", "ag": 4, "us": 8}, {"actor": "Axel Kicillof", "corto": "Kicillof", "ag": 5, "us": 5}, {"actor": "Victoria Villarruel", "corto": "Villarruel", "ag": 6, "us": 9}, {"actor": "Juan Schiaretti", "corto": "Schiaretti", "ag": 7, "us": 7}, {"actor": "Mauricio Macri", "corto": "Macri", "ag": 8, "us": 3}, {"actor": "Sergio Massa", "corto": "Massa", "ag": 9, "us": 4}, {"actor": "Myriam Bregman", "corto": "Bregman", "ag": 10, "us": 10}], "cambio_ag": [{"actor": "Sergio Massa", "corto": "Massa", "mid": 0.95, "lectura": "estable"}, {"actor": "Victoria Villarruel", "corto": "Villarruel", "mid": 0.71, "lectura": "cae"}, {"actor": "Javier Milei", "corto": "Milei", "mid": 0.62, "lectura": "cae"}, {"actor": "Axel Kicillof", "corto": "Kicillof", "mid": 0.58, "lectura": "cae"}, {"actor": "Patricia Bullrich", "corto": "Bullrich", "mid": 0.54, "lectura": "cae"}, {"actor": "Karina Milei", "corto": "Karina Milei", "mid": 0.43, "lectura": "cae"}, {"actor": "Mauricio Macri", "corto": "Macri", "mid": 0.29, "lectura": "cae"}, {"actor": "Cristina Fernández de Kirchner", "corto": "Cristina F. de Kirchner", "mid": 0.27, "lectura": "cae"}, {"actor": "Juan Schiaretti", "corto": "Schiaretti", "mid": 0.16, "lectura": "cae"}], "desc": [{"actor": "Cristina Fernández de Kirchner", "nivel": "Nacional", "v": 77.9}, {"actor": "Axel Kicillof", "nivel": "Nacional", "v": 74.7}, {"actor": "Juan Schiaretti", "nivel": "Nacional", "v": 70.8}, {"actor": "Mauricio Macri", "nivel": "Nacional", "v": 70.6}, {"actor": "Gabriel Bornoroni", "nivel": "Provincial", "v": 70.5}, {"actor": "Luis Juez", "nivel": "Provincial", "v": 68.6}, {"actor": "Rodrigo de Loredo", "nivel": "Provincial", "v": 65.7}, {"actor": "Miguel Siciliano", "nivel": "Ciudad", "v": 59.6}, {"actor": "Javier Milei", "nivel": "Nacional", "v": 59.3}, {"actor": "Karina Milei", "nivel": "Nacional", "v": 58.2}, {"actor": "Daniel Passerini", "nivel": "Ciudad", "v": 52.0}, {"actor": "Victoria Villarruel", "nivel": "Nacional", "v": 51.8}, {"actor": "Martín Llaryora", "nivel": "Provincial", "v": 44.6}, {"actor": "Patricia Bullrich", "nivel": "Nacional", "v": 44.4}, {"actor": "Juan Pablo Quinteros", "nivel": "Ciudad", "v": 19.9}], "meses": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre"], "lider": {"Nacional": [{"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}, {"a": "Milei", "b": "CFK", "empate": false}], "Provincial": [{"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Rodrigo de Loredo", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Gabriel Bornoroni", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Rodrigo de Loredo", "empate": false}, {"a": "Llaryora", "b": "Luis Juez", "empate": false}, {"a": "Llaryora", "b": "Gabriel Bornoroni", "empate": false}], "Ciudad": [{"a": "Quinteros", "b": "Passerini", "empate": false}, {"a": "Quinteros", "b": "Passerini", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": false}, {"a": "Passerini", "b": "Quinteros", "empate": true}]}, "genero": {"Nacional": [{"actor": "Javier Milei", "m": 100, "v": 100}, {"actor": "Cristina Fernández de Kirchner", "m": 17, "v": 17}, {"actor": "Mauricio Macri", "m": 9, "v": 11}], "Provincial": [{"actor": "Martín Llaryora", "m": 100, "v": 100}, {"actor": "Luis Juez", "m": 10, "v": 9}, {"actor": "Gabriel Bornoroni", "m": 8, "v": 7}], "Ciudad": [{"actor": "Juan Pablo Quinteros", "m": 100, "v": 98}, {"actor": "Daniel Passerini", "m": 76, "v": 100}, {"actor": "Miguel Siciliano", "m": 6, "v": 11}]}, "cambio": {"crece": [{"actor": "Juan Pablo Quinteros", "nivel": "Ciudad", "lo": 3.52, "hi": 3.62, "mid": 3.57, "lectura": "crece"}, {"actor": "Myriam Prunotto", "nivel": "Ciudad", "lo": 2.56, "hi": 3.29, "mid": 2.9, "lectura": "crece"}, {"actor": "Luis Juez", "nivel": "Provincial", "lo": 1.34, "hi": 1.97, "mid": 1.63, "lectura": "crece"}, {"actor": "Gabriel Bornoroni", "nivel": "Provincial", "lo": 1.32, "hi": 1.38, "mid": 1.35, "lectura": "crece"}], "cae": [{"actor": "Karina Milei", "nivel": "Nacional", "lo": 0.37, "hi": 0.42, "mid": 0.4, "lectura": "cae"}, {"actor": "Cristina Fernández de Kirchner", "nivel": "Nacional", "lo": 0.44, "hi": 0.5, "mid": 0.47, "lectura": "cae"}, {"actor": "Axel Kicillof", "nivel": "Nacional", "lo": 0.57, "hi": 0.65, "mid": 0.61, "lectura": "cae"}, {"actor": "Javier Milei", "nivel": "Nacional", "lo": 0.68, "hi": 0.72, "mid": 0.7, "lectura": "cae"}]}, "actores": [{"nivel": "Nacional", "actor": "Javier Milei", "corto": "Milei", "ag": [1, 100], "usu": [1, 100], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100], "cambio": {"mid": 0.7, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Patricia Bullrich", "corto": "Bullrich", "ag": [2, 9], "usu": [6, 3], "deb": [5, 5], "dif": [4, 6], "adh": [2, 11]}, {"nivel": "Nacional", "actor": "Cristina Fernández de Kirchner", "corto": "Cristina Fernández de Kirchner", "ag": [3, 8], "usu": [2, 21], "deb": [2, 14], "dif": [2, 8], "adh": [3, 9], "cambio": {"mid": 0.47, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Karina Milei", "corto": "Karina Milei", "ag": [4, 7], "usu": [8, 1], "deb": [4, 5], "dif": [3, 6], "adh": [4, 6], "cambio": {"mid": 0.4, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Axel Kicillof", "corto": "Kicillof", "ag": [5, 5], "usu": [5, 4], "deb": [3, 10], "dif": [5, 3], "adh": [6, 4], "cambio": {"mid": 0.61, "lectura": "cae"}}, {"nivel": "Nacional", "actor": "Victoria Villarruel", "corto": "Villarruel", "ag": [6, 4], "usu": [9, 1], "deb": [9, 2], "dif": [7, 2], "adh": [5, 5]}, {"nivel": "Nacional", "actor": "Juan Schiaretti", "corto": "Schiaretti", "ag": [7, 4], "usu": [7, 2], "deb": [8, 2], "dif": [6, 2], "adh": [8, 2]}, {"nivel": "Nacional", "actor": "Mauricio Macri", "corto": "Macri", "ag": [8, 4], "usu": [3, 13], "deb": [6, 5], "dif": [9, 1], "adh": [10, 2]}, {"nivel": "Nacional", "actor": "Sergio Massa", "corto": "Massa", "ag": [9, 2], "usu": [4, 5], "deb": [7, 3], "dif": [8, 1], "adh": [9, 2]}, {"nivel": "Nacional", "actor": "Myriam Bregman", "corto": "Bregman", "ag": [10, 1], "usu": [10, 1], "deb": [10, 1], "dif": [10, 1], "adh": [7, 2]}, {"nivel": "Provincial", "actor": "Martín Llaryora", "corto": "Llaryora", "ag": [1, 100], "usu": [1, 100], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100]}, {"nivel": "Provincial", "actor": "Luis Juez", "corto": "Juez", "ag": [2, 18], "usu": [2, 8], "deb": [2, 32], "dif": [2, 27], "adh": [2, 13], "cambio": {"mid": 1.63, "lectura": "crece"}}, {"nivel": "Provincial", "actor": "Rodrigo de Loredo", "corto": "De Loredo", "ag": [3, 15], "usu": [4, 4], "deb": [3, 21], "dif": [4, 10], "adh": [3, 13]}, {"nivel": "Provincial", "actor": "Gabriel Bornoroni", "corto": "Bornoroni", "ag": [4, 13], "usu": [3, 6], "deb": [4, 17], "dif": [3, 11], "adh": [4, 10], "cambio": {"mid": 1.35, "lectura": "crece"}}, {"nivel": "Ciudad", "actor": "Juan Pablo Quinteros", "corto": "Quinteros", "ag": [1, 100], "usu": [2, 91], "deb": [1, 100], "dif": [1, 100], "adh": [1, 100], "cambio": {"mid": 3.57, "lectura": "crece"}}, {"nivel": "Ciudad", "actor": "Daniel Passerini", "corto": "Passerini", "ag": [2, 45], "usu": [1, 100], "deb": [2, 60], "dif": [2, 16], "adh": [2, 19]}, {"nivel": "Ciudad", "actor": "Miguel Siciliano", "corto": "Siciliano", "ag": [3, 15], "usu": [3, 7], "deb": [4, 10], "dif": [3, 3], "adh": [3, 3]}, {"nivel": "Ciudad", "actor": "Myriam Prunotto", "corto": "Prunotto", "ag": [4, 12], "usu": [4, 2], "deb": [3, 13], "dif": [4, 3], "adh": [4, 1], "cambio": {"mid": 2.9, "lectura": "crece"}}], "emo": {"sin": {"Javier Milei": {"Simpatía": 17.8, "Descreimiento": 57.8, "Tristeza": 1.7, "Enojo": 20.9, "Asombro": 1.9}, "Cristina Fernández de Kirchner": {"Simpatía": 17.6, "Descreimiento": 68.6, "Tristeza": 0.6, "Enojo": 11.9, "Asombro": 1.3}, "Victoria Villarruel": {"Simpatía": 32.4, "Descreimiento": 45.2, "Tristeza": 1.0, "Enojo": 18.6, "Asombro": 2.8}, "Patricia Bullrich": {"Simpatía": 23.0, "Descreimiento": 48.5, "Tristeza": 1.9, "Enojo": 24.6, "Asombro": 2.0}, "Mauricio Macri": {"Simpatía": 12.8, "Descreimiento": 67.4, "Tristeza": 0.7, "Enojo": 18.0, "Asombro": 1.0}, "Axel Kicillof": {"Simpatía": 15.0, "Descreimiento": 75.9, "Tristeza": 0.2, "Enojo": 8.2, "Asombro": 0.7}, "Juan Schiaretti": {"Simpatía": 10.4, "Descreimiento": 48.2, "Tristeza": 1.6, "Enojo": 38.5, "Asombro": 1.2}, "Karina Milei": {"Simpatía": 16.2, "Descreimiento": 51.9, "Tristeza": 2.0, "Enojo": 27.8, "Asombro": 2.2}, "Martín Llaryora": {"Simpatía": 18.0, "Descreimiento": 57.2, "Tristeza": 7.3, "Enojo": 15.6, "Asombro": 1.9}, "Rodrigo de Loredo": {"Simpatía": 16.9, "Descreimiento": 60.5, "Tristeza": 3.1, "Enojo": 17.5, "Asombro": 2.1}, "Gabriel Bornoroni": {"Simpatía": 10.0, "Descreimiento": 61.1, "Tristeza": 1.6, "Enojo": 25.0, "Asombro": 2.2}, "Luis Juez": {"Simpatía": 8.2, "Descreimiento": 64.2, "Tristeza": 1.3, "Enojo": 23.2, "Asombro": 3.1}, "Daniel Passerini": {"Simpatía": 35.8, "Descreimiento": 48.9, "Tristeza": 0.6, "Enojo": 12.7, "Asombro": 2.0}, "Miguel Siciliano": {"Simpatía": 14.5, "Descreimiento": 64.3, "Tristeza": 1.1, "Enojo": 17.7, "Asombro": 2.4}, "Juan Pablo Quinteros": {"Simpatía": 17.8, "Descreimiento": 31.4, "Tristeza": 18.9, "Enojo": 26.5, "Asombro": 5.4}}, "con": {"Javier Milei": {"Simpatía": 19.9, "Descreimiento": 59.3, "Tristeza": 1.6, "Enojo": 17.8, "Asombro": 1.3}, "Cristina Fernández de Kirchner": {"Simpatía": 14.7, "Descreimiento": 77.9, "Tristeza": 0.4, "Enojo": 6.2, "Asombro": 0.8}, "Victoria Villarruel": {"Simpatía": 29.3, "Descreimiento": 51.8, "Tristeza": 0.8, "Enojo": 16.5, "Asombro": 1.6}, "Patricia Bullrich": {"Simpatía": 28.6, "Descreimiento": 44.4, "Tristeza": 1.5, "Enojo": 24.1, "Asombro": 1.4}, "Mauricio Macri": {"Simpatía": 9.6, "Descreimiento": 70.6, "Tristeza": 0.6, "Enojo": 18.3, "Asombro": 0.9}, "Axel Kicillof": {"Simpatía": 14.7, "Descreimiento": 74.7, "Tristeza": 0.2, "Enojo": 9.8, "Asombro": 0.5}, "Juan Schiaretti": {"Simpatía": 7.2, "Descreimiento": 70.8, "Tristeza": 0.8, "Enojo": 20.0, "Asombro": 1.3}, "Karina Milei": {"Simpatía": 12.8, "Descreimiento": 58.2, "Tristeza": 1.1, "Enojo": 26.3, "Asombro": 1.6}, "Martín Llaryora": {"Simpatía": 38.5, "Descreimiento": 44.6, "Tristeza": 3.4, "Enojo": 12.1, "Asombro": 1.3}, "Rodrigo de Loredo": {"Simpatía": 10.6, "Descreimiento": 65.7, "Tristeza": 1.9, "Enojo": 19.8, "Asombro": 2.0}, "Gabriel Bornoroni": {"Simpatía": 6.1, "Descreimiento": 70.5, "Tristeza": 1.0, "Enojo": 20.9, "Asombro": 1.6}, "Luis Juez": {"Simpatía": 4.9, "Descreimiento": 68.6, "Tristeza": 0.9, "Enojo": 23.9, "Asombro": 1.7}, "Daniel Passerini": {"Simpatía": 33.0, "Descreimiento": 52.0, "Tristeza": 0.5, "Enojo": 11.9, "Asombro": 2.6}, "Miguel Siciliano": {"Simpatía": 22.1, "Descreimiento": 59.6, "Tristeza": 0.8, "Enojo": 15.7, "Asombro": 1.9}, "Juan Pablo Quinteros": {"Simpatía": 41.3, "Descreimiento": 19.9, "Tristeza": 15.2, "Enojo": 19.6, "Asombro": 4.0}}}}</script>
 <script>
 (function(){
 const D=JSON.parse(document.getElementById("datos").textContent);
@@ -435,33 +471,48 @@ const principal=[...document.querySelectorAll("#principal .card")], actorBox=doc
 const reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
 const q=new URLSearchParams(location.search), GRABAR=q.has("grabar");
 const ES=(v,d)=>Number(v).toLocaleString("es-AR",{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
-const NIV={Nacional:"Actores nacionales",Provincial:"Actores provinciales",Ciudad:"Ciudad de Córdoba"};
+const NIV={Nacional:"Actores nacionales",Provincial:"Actores provinciales",Ciudad:"Actores de la ciudad"};
 const MED=[["ag","Agenda de medios"],["usu","Agenda de los usuarios"],["deb","Debate"],["dif","Difusión"],["adh","Adhesión"]];
 const timers=[]; const later=(f,ms)=>timers.push(setTimeout(f,reduce?0:ms));
 const logosHTML='<i class="lg-b" role="img" aria-label="Sicchar"></i><i class="lg-n" aria-hidden="true"></i>';
 
 /* ---------- contenidos que se arman con los datos ---------- */
 document.querySelectorAll(".c-niv[data-med]").forEach(c=>{
-  const m=c.dataset.med; c.querySelector(".niveles").innerHTML=["Nacional","Provincial","Ciudad"].map(nv=>'<div class="nivel"><div class="nt">'+NIV[nv]+'</div>'+
+  const m=c.dataset.med; c.querySelector(".niveles").innerHTML=(c.dataset.niv?[c.dataset.niv]:["Nacional","Provincial","Ciudad"]).map(nv=>'<div class="nivel"><div class="nt">'+NIV[nv]+'</div>'+
     D.medidas[m][nv].map((r,k)=>'<div class="fila'+(k===0?' dest':'')+'"><span class="a">'+r.actor+'</span><span class="t"><b data-w="'+r.idx+'"></b></span><span class="v">'+r.idx+'</span></div>').join("")+'</div>').join("");
 });
+(function(){ const el=document.getElementById("v_opo"); if(!el) return;
+  const pr=D.actores.filter(a=>a.nivel==="Provincial").slice().sort((x,y)=>y.deb[1]-x.deb[1]);
+  el.innerHTML='<div class="nivel"><div class="nt">Índice de debate, 100 igual a Llaryora</div>'+pr.map(a=>{const ref=a.actor==="Martín Llaryora";
+    return '<div class="fila'+(ref?' ref':(a.actor==="Luis Juez"?' dest':''))+'"><span class="a">'+a.actor+(ref?' (oficialismo)':'')+'</span><span class="t"><b data-w="'+a.deb[1]+'"></b></span><span class="v">'+a.deb[1]+'</span></div>';}).join("")+'</div>'; })();
 const COLA={"Milei":["var(--naranja)","var(--negro)"],"Llaryora":["var(--violeta)","#fff"],"Quinteros":["var(--agua)","var(--negro)"],"Passerini":["var(--salmon)","var(--negro)"]};
-(function(){ const g=document.getElementById("v_grilla"); let h='<div></div><div class="hd">Nacional</div><div class="hd">Provincial</div><div class="hd">Ciudad</div>';
+(function(){ const g=document.getElementById("v_grilla"); let h='<div></div><div class="hd">Act. nacionales</div><div class="hd">Act. provinciales</div><div class="hd">Act. de la ciudad</div>';
   D.meses.forEach((m,i)=>{ h+='<div class="ms">'+m.slice(0,3)+'</div>'; ["Nacional","Provincial","Ciudad"].forEach(nv=>{ const x=D.lider[nv][i], c=COLA[x.a]||["var(--gris)","#fff"];
-    h+='<div class="c" data-i="'+i+'" style="background:'+c[0]+';color:'+c[1]+'">'+x.a+(x.empate?'<small>empate</small>':'')+'</div>'; }); }); g.innerHTML=h; })();
-document.getElementById("v_genero").innerHTML=D.genero.Ciudad.map(r=>'<div class="g"><div class="n">'+r.actor+'</div>'+
+    if(x.empate){ const c2=COLA[x.b]||["var(--gris)","#fff"]; h+='<div class="c emp" data-i="'+i+'"><span style="background:'+c[0]+';color:'+c[1]+'">'+x.a+'</span><span style="background:'+c2[0]+';color:'+c2[1]+'">'+x.b+'</span></div>'; }
+    else h+='<div class="c" data-i="'+i+'" style="background:'+c[0]+';color:'+c[1]+'">'+x.a+'</div>'; }); }); g.innerHTML=h; })();
+if(document.getElementById("v_genero")) document.getElementById("v_genero").innerHTML=D.genero.Ciudad.map(r=>'<div class="g"><div class="n">'+r.actor+'</div>'+
   '<div class="r"><span class="t"><b class="m" data-w="'+r.m+'"></b></span><span class="v">'+r.m+'</span></div>'+
   '<div class="r"><span class="t"><b class="v" data-w="'+r.v+'"></b></span><span class="v">'+r.v+'</span></div></div>').join("");
 const corto=a=>({"Cristina Fernández de Kirchner":"Cristina F. de Kirchner","Juan Pablo Quinteros":"Quinteros"}[a]||a);
-document.getElementById("v_chips").innerHTML='<div><div class="tt">También creció para</div><div class="cs">'+D.cambio.crece.slice(1).map(c=>'<span>'+corto(c.actor)+'<b>'+ES(c.mid,1)+'</b></span>').join("")+'</div></div>'+
+if(document.getElementById("v_chips")) document.getElementById("v_chips").innerHTML='<div><div class="tt">También creció el debate sobre</div><div class="cs">'+D.cambio.crece.filter(c=>c.actor!=="Luis Juez").map(c=>'<span>'+corto(c.actor)+'<b>'+ES(c.mid,1)+'</b></span>').join("")+'</div></div>'+
   '<div><div class="tt">Cayó para</div><div class="cs">'+D.cambio.cae.slice().sort((a,b)=>b.mid-a.mid).map(c=>'<span>'+corto(c.actor)+'<b>'+ES(c.mid,1)+'</b></span>').join("")+'</div></div>';
 
 /* emociones: reacción habitual (sin los posteos virales) y con todos los posteos */
 const EMOA=["Juan Pablo Quinteros","Martín Llaryora"].map(n=>({actor:n,h:D.emo.sin[n],t:D.emo.con[n]})).filter(x=>x.h&&x.t);
-document.getElementById("v_emo").innerHTML=EMOA.map(x=>'<div class="e"><div class="n">'+x.actor+'</div>'+
+if(document.getElementById("v_emo")) document.getElementById("v_emo").innerHTML=EMOA.map(x=>'<div class="e"><div class="n">'+x.actor+'</div>'+
   '<div class="r"><span class="t"><b style="background:var(--naranja)" data-h="'+x.h["Simpatía"]+'" data-c="'+x.t["Simpatía"]+'"></b></span><span class="v" data-h="'+x.h["Simpatía"]+'" data-c="'+x.t["Simpatía"]+'">0%</span></div>'+
   '<div class="r"><span class="t"><b style="background:var(--amarillo)" data-h="'+x.h["Descreimiento"]+'" data-c="'+x.t["Descreimiento"]+'"></b></span><span class="v" data-h="'+x.h["Descreimiento"]+'" data-c="'+x.t["Descreimiento"]+'">0%</span></div></div>').join("");
 function cuenta(e,de,a,ms){ if(reduce){e.textContent=ES(a,0)+"%";return;} const t0=performance.now(); const iv=setInterval(()=>{const p=Math.min(1,(performance.now()-t0)/ms), v=de+(a-de)*(p<.5?2*p*p:1-Math.pow(-2*p+2,2)/2); e.textContent=ES(v,0)+"%"; if(p>=1)clearInterval(iv);},30); timers.push(iv); }
+/* v4: agenda de medios frente a 2025 (actores nacionales con comparación) */
+(function(){ const el=document.getElementById("v_massa"); if(!el||!D.cambio_ag) return;
+  el.innerHTML='<div class="nivel"><div class="nt">Veces su lugar de 2025 · menos de 1 indica caída</div>'+D.cambio_ag.map(r=>{const d=r.actor==="Sergio Massa";
+    return '<div class="fila'+(d?' dest':'')+'"><span class="a">'+r.corto+'</span><span class="t"><b data-w="'+Math.round(r.mid*100)+'"></b></span><span class="v">'+ES(r.mid,2)+'</span></div>';}).join("")+'</div>'; })();
+/* v4: descreimiento con todos los posteos, de mayor a menor */
+(function(){ const el=document.getElementById("v_desc"); if(!el||!D.desc) return; const cc=a=>({"Cristina Fernández de Kirchner":"Cristina F. de Kirchner","Juan Pablo Quinteros":"Juan Pablo Quinteros"}[a]||a);
+  const fila=(r,d)=>'<div class="fila'+(d?' dest':'')+'"><span class="a">'+cc(r.actor)+'</span><span class="t"><b data-w="'+Math.round(r.v)+'"></b></span><span class="v">'+ES(r.v,0)+'%</span></div>';
+  const top=D.desc.slice(0,5), ult=D.desc[D.desc.length-1];
+  el.innerHTML='<div class="nivel"><div class="nt">Mayor descreimiento</div>'+top.map((r,k)=>fila(r,k===0)).join("")+'</div>'+
+    '<div class="nivel"><div class="nt">Menor descreimiento</div>'+fila(ult,false)+'</div>'; })();
 /* carril de puestos */
 const eje=document.getElementById("eje"), N=10;
 for(let k=1;k<=N;k++){const p=document.createElement("div");p.className="p";p.style.top=((k-.5)/N*100)+"%";p.innerHTML="<span>"+k+".º</span>";eje.appendChild(p);}
@@ -480,10 +531,10 @@ function anim(c){
   if(k==="actor") barrasDe(c,".puestos5 .t b",800);
   if(k==="cambio"){ c.querySelectorAll(".dec").forEach(e=>{const to=+e.dataset.to; if(reduce){e.textContent=ES(to,1);return;} let v=1; e.textContent=ES(1,1); const iv=setInterval(()=>{v=Math.min(to,v+.1);e.textContent=ES(v,1);if(v>=to)clearInterval(iv);},45);timers.push(iv);}); }
   if(k==="grilla"){ const cs=[...c.querySelectorAll(".grilla .c")]; cs.forEach(x=>x.classList.remove("v")); cs.forEach(x=>later(()=>x.classList.add("v"),800+(+x.dataset.i)*380)); }
-  if(k==="emo"){ const bs=[...c.querySelectorAll(".emos .t b")], vs=[...c.querySelectorAll(".emos .v")], m0=c.querySelector(".modo .m0"), m1=c.querySelector(".modo .m1");
-    m0.classList.add("on"); m1.classList.remove("on"); bs.forEach(b=>{b.style.transition="none";b.style.width="0";void b.offsetWidth;b.style.transition="";}); vs.forEach(v=>v.textContent="0%");
+  if(k==="emo"){ const bs=[...c.querySelectorAll(".emos .t b")], vs=[...c.querySelectorAll(".emos .v")], est=c.querySelector("#emo_estado"); const rot=t=>{ est.classList.add("cambia"); later(()=>{est.textContent=t; est.classList.remove("cambia");},350); };
+    est.textContent="En la reacción habitual"; est.classList.remove("cambia"); bs.forEach(b=>{b.style.transition="none";b.style.width="0";void b.offsetWidth;b.style.transition="";}); vs.forEach(v=>v.textContent="0%");
     later(()=>{ bs.forEach(b=>b.style.width=b.dataset.h+"%"); vs.forEach(v=>cuenta(v,0,+v.dataset.h,1300)); },900);
-    later(()=>{ m0.classList.remove("on"); m1.classList.add("on"); bs.forEach(b=>b.style.width=b.dataset.c+"%"); vs.forEach(v=>cuenta(v,+v.dataset.h,+v.dataset.c,1400)); },4300); }
+    later(()=>{ rot("Con todos los posteos, incluidos los virales"); bs.forEach(b=>b.style.width=b.dataset.c+"%"); vs.forEach(v=>cuenta(v,+v.dataset.h,+v.dataset.c,1400)); },4300); }
   if(k==="aemo") c.querySelectorAll(".pila i").forEach((b,j)=>{ b.style.transition="none"; b.style.width="0"; void b.offsetWidth; b.style.transition=""; later(()=>b.style.width=b.dataset.w+"%",800+j*120); });
   if(k==="puestos"){ fichas.forEach(f=>f.el.style.transition="none"); fichasA("a"); void eje.offsetWidth; fichas.forEach(f=>f.el.style.transition=""); later(()=>fichasA("b"),1600); }
   if(k==="cifra"){ c.querySelectorAll(".dec").forEach(e=>{const to=+e.dataset.to, d=+(e.dataset.dec||0); if(reduce){e.textContent=ES(to,d);return;} let v=0; const st=Math.max(to/24,d?0.05:1); const iv=setInterval(()=>{v=Math.min(to,v+st);e.textContent=ES(d?v:Math.round(v),d);if(v>=to)clearInterval(iv);},40);timers.push(iv);}); }
@@ -509,7 +560,7 @@ function show(i){
   previa=c;
   stage.classList.toggle("claro",/bg-(claro|naranja|salmon)/.test(c.className));
   bars().forEach((b,j)=>b.style.width=j<i?"100%":"0%");
-  cur=i; dur=+c.dataset.dur||6000; t0=performance.now(); paused=false; stage.classList.remove("paused");
+  cur=i; dur=+c.dataset.dur||6000; t0=performance.now(); paused=false; stage.classList.remove("paused"); syncPP();
   anim(c); tick();
 }
 function tick(){ cancelAnimationFrame(raf); raf=requestAnimationFrame(function f(now){ if(paused) return; const p=Math.min(1,(now-t0)/dur); const b=bars()[cur]; if(b) b.style.width=(p*100)+"%"; if(p>=1){ show(cur+1); return; } raf=requestAnimationFrame(f); }); }
@@ -522,8 +573,11 @@ function end(){
   fin.classList.add("on");
 }
 function jugar(lista,m){ cards=lista; modo=m; cur=-1; previa=null; armarBarras(); show(0); }
-function pause(){ if(paused||fin.classList.contains("on"))return; paused=true; pauseAt=performance.now(); stage.classList.add("paused"); }
-function resume(){ if(!paused)return; paused=false; t0+=performance.now()-pauseAt; stage.classList.remove("paused"); tick(); }
+const pp=document.getElementById("pp");
+function syncPP(){ if(!pp) return; pp.setAttribute("aria-label",paused?"Seguir":"Pausar"); pp.setAttribute("aria-pressed",paused?"true":"false"); }
+function pause(){ if(paused||fin.classList.contains("on"))return; paused=true; pauseAt=performance.now(); stage.classList.add("paused"); syncPP(); }
+function resume(){ if(!paused)return; paused=false; t0+=performance.now()-pauseAt; stage.classList.remove("paused"); syncPP(); tick(); }
+function alternar(){ paused?resume():pause(); }
 
 fin.addEventListener("click",async e=>{ const a=(e.target.closest("button")||{}).dataset; if(!a||!a.a) return;
   if(a.a==="otra"||a.a==="resumen"){ actorBox.innerHTML=""; jugar(principal,"principal"); }
@@ -542,6 +596,8 @@ document.getElementById("cerrarElige").addEventListener("click",()=>{ elige.clas
 document.getElementById("grupos").addEventListener("click",e=>{ const b=e.target.closest("button[data-actor]"); if(!b) return; const a=D.actores.find(x=>x.actor===b.dataset.actor); elige.classList.remove("on"); jugar(armarActor(a),"actor"); });
 
 const ORD=n=>n+".º";
+const LAMED={"Agenda de medios":"la agenda de medios","Agenda de los usuarios":"la agenda de los usuarios","Debate":"el debate","Difusión":"la difusión","Adhesión":"la adhesión"};
+const ENTRE={Nacional:"entre los actores nacionales analizados",Provincial:"entre los actores provinciales analizados",Ciudad:"entre los actores de la ciudad analizados"};
 function armarActor(a){
   const fondos={Nacional:"bg-violeta",Provincial:"bg-naranja",Ciudad:"bg-salmon"};
   const ape=a.corto;
@@ -549,12 +605,12 @@ function armarActor(a){
   const todas1=MED.every(m=>a[m[0]][0]===1);
   let h='';
   h+='<section class="card bg-negro c-titular" data-dur="6000"><p class="kick" data-in style="--d:100">'+NIV[a.nivel]+'</p><p class="q" data-in style="--d:300">Así fue el año en la conversación digital de…</p><p class="r'+(a.actor.length>22?' m':'')+'" data-in style="--d:2000">'+a.actor+'</p><div class="marca" data-in style="--d:2300"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
-  h+='<section class="card '+fondos[a.nivel]+' c-actor" data-dur="9500" data-anim="actor"><p class="kick" data-in style="--d:100">'+a.actor+'</p><h2 class="h" data-in style="--d:250">Su puesto en cada medida</h2>'+
+  h+='<section class="card '+fondos[a.nivel]+' c-actor" data-dur="9500" data-anim="actor"><p class="kick" data-in style="--d:100">'+a.actor+'</p><h2 class="h" data-in style="--d:250">Su puesto en cada medida, '+ENTRE[a.nivel].replace(' analizados','')+'</h2>'+
      '<div class="puestos5" data-in style="--d:450">'+MED.map(m=>{const v=a[m[0]];return '<div class="r"><span class="pz">'+ORD(v[0])+'</span><div><div class="md"><span>'+m[1]+'</span><span>'+v[1]+'</span></div><div class="t"><b data-w="'+v[1]+'"></b></div></div></div>';}).join("")+'</div>'+
      '<div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
   const mv=a[mejor[0]];
-  const txtMejor = todas1 ? ape+' encabezó las cinco medidas de su nivel.'
-                 : (mv[0]===1 ? ape+' encabezó su nivel en '+mejor[1].toLowerCase()+'.' : ape+' tuvo su mejor puesto en '+mejor[1].toLowerCase()+', con un índice de '+mv[1]+'.');
+  const txtMejor = todas1 ? ape+' encabezó las cinco medidas '+ENTRE[a.nivel]+'.'
+                 : (mv[0]===1 ? ape+' fue primero '+ENTRE[a.nivel]+' en '+(LAMED[mejor[1]]||mejor[1].toLowerCase())+'.' : ape+' tuvo su mejor puesto '+ENTRE[a.nivel]+' en '+(LAMED[mejor[1]]||mejor[1].toLowerCase())+', con un índice de '+mv[1]+'.');
   h+='<section class="card bg-claro c-dato" data-dur="8000" data-anim="cifra"><p class="kick" data-in style="--d:100">'+(todas1?'Las cinco medidas':mejor[1])+'</p>'+
      '<div class="mega" data-in style="--d:250'+(todas1?';font-size:24cqw':'')+'">'+(todas1?'5 de 5':ORD(mv[0]))+'</div><p class="line" data-in style="--d:450">'+txtMejor+'</p>'+
      '<div class="marca" data-in style="--d:800"><span>Córdoba en redes · 2026</span>'+logosHTML+'</div></section>';
@@ -579,17 +635,29 @@ function armarActor(a){
 }
 
 /* ---------- toques, teclas y visibilidad ---------- */
-let downAt=0, holdT=0;
-["tapL","tapR"].forEach(id=>{const el=document.getElementById(id); if(!el) return;
-  el.addEventListener("pointerdown",()=>{downAt=performance.now();holdT=setTimeout(pause,220);});
-  el.addEventListener("pointerup",()=>{clearTimeout(holdT); if(paused){resume();return;} if(performance.now()-downAt<220){ id==="tapL"?show(cur-1):show(cur+1);} });
-  el.addEventListener("pointerleave",()=>{clearTimeout(holdT); if(paused)resume();});
-});
-document.addEventListener("keydown",e=>{ if(elige.classList.contains("on"))return; if(e.key==="ArrowRight")show(cur+1); else if(e.key==="ArrowLeft")show(cur-1); else if(e.key===" "){e.preventDefault(); paused?resume():pause();} });
+let downAt=0, holdT=0, porHold=false, zonaDown=null;
+let GRABAR_SIN_TOQUES=false;
+const PE=!!window.PointerEvent;
+/* toques sobre el escenario: izquierda (22%) vuelve, derecha (22%) avanza, centro pausa o reanuda.
+   Mantener apretado un costado pausa mientras dura. Los botones y paneles quedan fuera. */
+function zona(e){ const r=stage.getBoundingClientRect(), fx=(e.clientX-r.left)/r.width; return fx<.22?"izq":(fx>.78?"der":"cen"); }
+function propio(e){ return !!(e.target.closest&&e.target.closest("button,a,.elige,.fin")); }
+function accion(z){ if(GRABAR_SIN_TOQUES) return; if(z==="izq") show(cur-1); else if(z==="der") show(cur+1); else alternar(); }
+if(PE){
+  stage.addEventListener("pointerdown",e=>{ if(propio(e)||(e.pointerType==="mouse"&&e.button!==0)){ zonaDown=null; return; } zonaDown=zona(e); downAt=performance.now(); porHold=false;
+    clearTimeout(holdT); if(zonaDown!=="cen") holdT=setTimeout(()=>{ if(!paused){ pause(); porHold=true; } },350); });
+  stage.addEventListener("pointerup",e=>{ clearTimeout(holdT); const z=zonaDown; zonaDown=null; if(!z) return;
+    if(porHold){ porHold=false; resume(); return; } if(performance.now()-downAt<350) accion(z); });
+  stage.addEventListener("pointercancel",()=>{ clearTimeout(holdT); zonaDown=null; if(porHold){ porHold=false; resume(); } });
+} else {
+  stage.addEventListener("click",e=>{ if(propio(e)) return; accion(zona(e)); });
+}
+if(pp) pp.addEventListener("click",e=>{ e.stopPropagation(); alternar(); });
+document.addEventListener("keydown",e=>{ if(elige.classList.contains("on"))return; if(e.key==="ArrowRight")show(cur+1); else if(e.key==="ArrowLeft")show(cur-1); else if(e.key===" "||e.key==="k"){ if(e.target&&e.target.closest&&e.target.closest("button")) return; e.preventDefault(); alternar(); } });
 document.addEventListener("visibilitychange",()=>{ if(GRABAR)return; document.hidden?pause():resume(); });
 
 /* modo grabación: ?grabar=N&hasta=M reproduce de N a M sin barras ni controles; ?actor=Nombre arranca en el año de ese actor */
-if(GRABAR){ prog.style.display="none"; ["tapL","tapR"].forEach(id=>document.getElementById(id).remove()); document.querySelectorAll("[data-elegir]").forEach(b=>b.style.visibility="hidden"); if(q.has("hasta")) hasta=+q.get("hasta"); }
+if(GRABAR){ prog.style.display="none"; ["tapL","tapR","tapC","pp"].forEach(id=>{const x=document.getElementById(id); if(x) x.remove();}); GRABAR_SIN_TOQUES=true; document.querySelectorAll("[data-elegir]").forEach(b=>b.style.visibility="hidden"); if(q.has("hasta")) hasta=+q.get("hasta"); }
 (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>{
   window.__inicio=Date.now();
   if(q.has("actor")){ const a=D.actores.find(x=>x.actor===q.get("actor")); if(a){ jugar(armarActor(a),"actor"); return; } }
